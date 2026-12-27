@@ -1,0 +1,619 @@
+{
+  "title": "How Contributors Earn Up to $17,000+ on DataAnnotation.tech: Eligible Regions and How to Start",
+  "cover_media": {
+    "media_category": "tweet_image",
+    "media_id": "2136831284143898625"
+  },
+  "content_state": {
+    "blocks": [
+      {
+        "key": "b0",
+        "type": "unstyled",
+        "text": "DataAnnotation.tech is one of the better paying remote AI training platforms out there. Contributors rate chatbot answers, compare AI outputs, check facts, review code, and write prompts, and they get paid through PayPal."
+      },
+      {
+        "key": "b1",
+        "type": "unstyled",
+        "text": "Some DataAnnotation contributors have earned up to $17,000+. Below is a contributor earnings dashboard showing $17,015.53, followed by more DataAnnotation Funds dashboards showing recent monthly payouts. Results vary a lot from person to person."
+      },
+      {
+        "key": "b2",
+        "type": "atomic",
+        "text": " ",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 1,
+            "key": 0
+          }
+        ]
+      },
+      {
+        "key": "b3",
+        "type": "unstyled",
+        "text": "DataAnnotation contributor earnings dashboard showing $17,015.53 earned since October 2026."
+      },
+      {
+        "key": "f0",
+        "type": "unstyled",
+        "text": "Here are more DataAnnotation Funds dashboards showing recent monthly payouts."
+      },
+      {
+        "key": "fi0",
+        "type": "atomic",
+        "text": " ",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 1,
+            "key": 9
+          }
+        ]
+      },
+      {
+        "key": "fc0",
+        "type": "unstyled",
+        "text": "DataAnnotation Funds dashboard showing $5,696.31 earned since September 2026, including $4,814.03 in October 2026."
+      },
+      {
+        "key": "fi1",
+        "type": "atomic",
+        "text": " ",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 1,
+            "key": 10
+          }
+        ]
+      },
+      {
+        "key": "fc1",
+        "type": "unstyled",
+        "text": "DataAnnotation Funds dashboard showing $2,899.63 earned in a single month (November 2026)."
+      },
+      {
+        "key": "fi2",
+        "type": "atomic",
+        "text": " ",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 1,
+            "key": 11
+          }
+        ]
+      },
+      {
+        "key": "fc2",
+        "type": "unstyled",
+        "text": "DataAnnotation Funds dashboard showing $1,255.32 earned and paid out in November 2026."
+      },
+      {
+        "key": "b6",
+        "type": "unstyled",
+        "text": "I work in AI training myself, and I use Work Proxy's tools to prepare CVs and get ready for applications on platforms like this. In this article I will cover what the work pays, which regions DataAnnotation accepts people from, how to get through the starter assessment, and how to prepare properly."
+      },
+      {
+        "key": "b7",
+        "type": "header-two",
+        "text": "What the Work Pays"
+      },
+      {
+        "key": "b8",
+        "type": "unstyled",
+        "text": "DataAnnotation's official FAQ lists these starting rates by track:"
+      },
+      {
+        "key": "b9",
+        "type": "unordered-list-item",
+        "text": "General projects: starting at $25 to $50 per hour for rating chatbot responses, comparing AI outputs, and testing image generation.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 17,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b10",
+        "type": "unordered-list-item",
+        "text": "Multilingual projects: starting at $25 to $40 per hour for translation, localization, and cross-language work.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 22,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b11",
+        "type": "unordered-list-item",
+        "text": "Coding projects: starting at $40 to $150+ per hour for reviewing and debugging AI-generated code.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 16,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b12",
+        "type": "unordered-list-item",
+        "text": "STEM projects: starting at $40 to $125+ per hour for math, physics, biology, and chemistry work.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 14,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b13",
+        "type": "unordered-list-item",
+        "text": "Professional projects: starting at $40 to $125+ per hour for work that needs law, finance, or medicine credentials.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 22,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b14",
+        "type": "unstyled",
+        "text": "In practice, what contributors report is a bit more grounded than the top of those ranges:"
+      },
+      {
+        "key": "b15",
+        "type": "unordered-list-item",
+        "text": "New generalists often start around $20 per hour and move up to $25 per hour within days or weeks."
+      },
+      {
+        "key": "b16",
+        "type": "unordered-list-item",
+        "text": "Experienced generalists report projects paying $28 to $40 per hour, and some say they have seen $45 to $50."
+      },
+      {
+        "key": "b17",
+        "type": "unordered-list-item",
+        "text": "One coder who had been on the platform for about two weeks reported coding projects between $55 and $75 per hour."
+      },
+      {
+        "key": "b18",
+        "type": "unordered-list-item",
+        "text": "Bilingual contributors, including Hindi and French bilinguals, report roughly $20 to $35 per hour."
+      },
+      {
+        "key": "b19",
+        "type": "unstyled",
+        "text": "On payouts, contributors say hourly projects are approved about 7 days after you submit your time, and per-task projects about 3 days after. PayPal is the only payout method, so the email on your PayPal account has to match the one on your DataAnnotation account."
+      },
+      {
+        "key": "b22",
+        "type": "header-two",
+        "text": "Regions Where DataAnnotation Is Available"
+      },
+      {
+        "key": "b23",
+        "type": "unstyled",
+        "text": "DataAnnotation's core hiring is for English-speaking contributors in six countries:"
+      },
+      {
+        "key": "b24",
+        "type": "unordered-list-item",
+        "text": "United States"
+      },
+      {
+        "key": "b25",
+        "type": "unordered-list-item",
+        "text": "Canada"
+      },
+      {
+        "key": "b26",
+        "type": "unordered-list-item",
+        "text": "United Kingdom"
+      },
+      {
+        "key": "b27",
+        "type": "unordered-list-item",
+        "text": "Ireland"
+      },
+      {
+        "key": "b28",
+        "type": "unordered-list-item",
+        "text": "Australia"
+      },
+      {
+        "key": "b29",
+        "type": "unordered-list-item",
+        "text": "New Zealand"
+      },
+      {
+        "key": "b30",
+        "type": "unstyled",
+        "text": "Outside those six, contributors report that DataAnnotation recruits bilingual and specialist contributors in some other countries for specific languages. Examples that come up include Hindi bilingual work from India, Tagalog bilingual assessments, German-English bilingual work, and Arabic bilingual options. A coder based in India also posted in December 2026 about suddenly seeing hundreds of $75 per hour projects after a two-week drought."
+      },
+      {
+        "key": "b31",
+        "type": "unstyled",
+        "text": "Bilingual openings depend on the language and the country, and they change over time. The only reliable check is the signup page itself: apply from where you actually live, with your real details, and see which assessments you are offered. Applying with a location that is not yours, or using a VPN, goes against the platform's rules and puts the account at risk, especially during identity verification."
+      },
+      {
+        "key": "b32",
+        "type": "header-two",
+        "text": "How to Join and Pass the Starter Assessment"
+      },
+      {
+        "key": "b33",
+        "type": "unstyled",
+        "text": "There are no recruiters and no interviews on DataAnnotation. Everything depends on the assessments."
+      },
+      {
+        "key": "b34",
+        "type": "ordered-list-item",
+        "text": "Sign up on the official site at dataannotation.tech from an eligible location, and pick the starter assessment that matches your skills: general, coding, multilingual, or a specialist track.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 28,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b35",
+        "type": "ordered-list-item",
+        "text": "Do the starter assessment in one sitting. Contributors say people who start it and leave before finishing rarely get anywhere afterwards. The general assessment takes about an hour, and specialist ones can take one to two hours.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 41,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b36",
+        "type": "ordered-list-item",
+        "text": "Follow every instruction exactly. Read the full task, answer every part, and explain your reasoning in clear writing. Successful applicants spend more time on thorough answers instead of rushing.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 33,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b37",
+        "type": "ordered-list-item",
+        "text": "Fact-check before you submit. Check claims, numbers, and code instead of trusting what the AI wrote.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 29,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b38",
+        "type": "ordered-list-item",
+        "text": "You only get one attempt. DataAnnotation says there are no retakes, so review your answers carefully before you submit.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 25,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b39",
+        "type": "ordered-list-item",
+        "text": "Complete the core or coding qualification quickly if it appears. Some contributors say the follow-up assessment can disappear if it is not started within about a day.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 64,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b40",
+        "type": "ordered-list-item",
+        "text": "Wait for the result and check your dashboard. Approval usually comes by email within a few days. DataAnnotation does not send rejection emails, so a dashboard with project and qualification tabs means you are in.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 45,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b41",
+        "type": "ordered-list-item",
+        "text": "Verify your identity when asked. Use your own valid government ID, and turn off any VPN as the FAQ instructs.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 32,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b42",
+        "type": "unstyled",
+        "text": "After you are accepted, take the extra qualification tests on your dashboard. Passing them unlocks more projects and higher-paying work."
+      },
+      {
+        "key": "b43",
+        "type": "header-two",
+        "text": "What Keeps Contributors Earning"
+      },
+      {
+        "key": "b44",
+        "type": "unstyled",
+        "text": "Getting in is only the first step. Contributors who keep earning over time share a few habits:"
+      },
+      {
+        "key": "b45",
+        "type": "unordered-list-item",
+        "text": "Quality comes first. DataAnnotation reviews work for accuracy, and the FAQ says poor quality work can lead to losing access to future projects. Contributors call a sudden empty dashboard with no projects the \"dash of death\".",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 20,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b46",
+        "type": "unordered-list-item",
+        "text": "Report your time honestly. Hourly projects rely on the time you log, and you have 24 hours to report it. Use a timer and log the real time you worked.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 26,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b47",
+        "type": "unordered-list-item",
+        "text": "Expect ups and downs. Work volume changes. Contributors post about one or two week droughts followed by dashboards full of projects again, so it helps to have other platforms and skills alongside it.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 21,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b48",
+        "type": "unordered-list-item",
+        "text": "Keep going through slow periods. Earnings can stall for a while and then pick back up, so consistency matters more than any single week.",
+        "inline_style_ranges": [
+          {
+            "offset": 0,
+            "length": 32,
+            "style": "bold"
+          }
+        ]
+      },
+      {
+        "key": "b53",
+        "type": "header-two",
+        "text": "Prepare Your CV With the Work Proxy CV Maker"
+      },
+      {
+        "key": "b54",
+        "type": "unstyled",
+        "text": "DataAnnotation itself does not ask for a CV, but most other AI training platforms do, including Mercor, micro1, Begun, Handshake AI, and Alignerr. A strong, domain-focused CV helps you get picked for the projects that match what you know."
+      },
+      {
+        "key": "b55",
+        "type": "unstyled",
+        "text": "I use the Work Proxy CV Maker to build clean evaluator CVs. It helps you present your real experience around the skills these platforms look for, such as writing, fact-checking, research, coding, or a specialist field like finance, law, or science. Tailoring your CV to one or two domains you actually understand works much better than sending the same generic CV everywhere.",
+        "entity_ranges": [
+          {
+            "offset": 10,
+            "length": 19,
+            "key": 5
+          }
+        ]
+      },
+      {
+        "key": "b56",
+        "type": "header-two",
+        "text": "More Work Proxy Tools That Help"
+      },
+      {
+        "key": "b57",
+        "type": "unordered-list-item",
+        "text": "Work Proxy Jobs lists live AI training roles, and you can tailor your CV to a job straight from its job page.",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 15,
+            "key": 6
+          }
+        ]
+      },
+      {
+        "key": "b58",
+        "type": "unordered-list-item",
+        "text": "AI Training Master Class covers how AI training work is done, how assessments are structured, and how to keep your quality high.",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 24,
+            "key": 7
+          }
+        ]
+      },
+      {
+        "key": "b59",
+        "type": "unordered-list-item",
+        "text": "Live Interview Copilot helps you prepare for platforms that use video or AI interviews. It works on the Chrome browser.",
+        "entity_ranges": [
+          {
+            "offset": 0,
+            "length": 22,
+            "key": 8
+          }
+        ]
+      },
+      {
+        "key": "b60",
+        "type": "header-two",
+        "text": "Get Guidance on WhatsApp"
+      },
+      {
+        "key": "b61",
+        "type": "unstyled",
+        "text": "If you live in one of the eligible regions and want direct guidance on getting started with DataAnnotation and preparing your application the right way, send me a DM on WhatsApp."
+      },
+      {
+        "key": "b62",
+        "type": "unstyled",
+        "text": "WhatsApp: [PASTE YOUR WHATSAPP LINK HERE]"
+      },
+      {
+        "key": "b63",
+        "type": "unstyled",
+        "text": "Work Proxy CV Maker: https://www.workproxy.fun/cv"
+      },
+      {
+        "key": "b64",
+        "type": "unstyled",
+        "text": "Work Proxy Jobs: https://www.workproxy.fun/jobs"
+      },
+      {
+        "key": "b65",
+        "type": "unstyled",
+        "text": "AI Training Master Class: https://www.workproxy.fun/academy"
+      },
+      {
+        "key": "b66",
+        "type": "unstyled",
+        "text": "Live Interview Copilot: https://www.workproxy.fun/interviews"
+      }
+    ],
+    "entities": [
+      {
+        "key": "0",
+        "value": {
+          "type": "image",
+          "mutability": "immutable",
+          "data": {
+            "media_items": [
+              {
+                "media_id": "2136831289961353216",
+                "media_category": "tweet_image"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "key": "5",
+        "value": {
+          "type": "link",
+          "mutability": "mutable",
+          "data": {
+            "url": "https://www.workproxy.fun/cv"
+          }
+        }
+      },
+      {
+        "key": "6",
+        "value": {
+          "type": "link",
+          "mutability": "mutable",
+          "data": {
+            "url": "https://www.workproxy.fun/jobs"
+          }
+        }
+      },
+      {
+        "key": "7",
+        "value": {
+          "type": "link",
+          "mutability": "mutable",
+          "data": {
+            "url": "https://www.workproxy.fun/academy"
+          }
+        }
+      },
+      {
+        "key": "8",
+        "value": {
+          "type": "link",
+          "mutability": "mutable",
+          "data": {
+            "url": "https://www.workproxy.fun/interviews"
+          }
+        }
+      },
+      {
+        "key": "9",
+        "value": {
+          "type": "image",
+          "mutability": "immutable",
+          "data": {
+            "media_items": [
+              {
+                "media_id": "2136833277482647552",
+                "media_category": "tweet_image"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "key": "10",
+        "value": {
+          "type": "image",
+          "mutability": "immutable",
+          "data": {
+            "media_items": [
+              {
+                "media_id": "2136833284361355264",
+                "media_category": "tweet_image"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "key": "11",
+        "value": {
+          "type": "image",
+          "mutability": "immutable",
+          "data": {
+            "media_items": [
+              {
+                "media_id": "2136833365642711040",
+                "media_category": "tweet_image"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "ready_to_post_caption": "Contributors on DataAnnotation.tech are earning up to $17,000+. Here are the eligible regions, how to pass the starter assessment, and how I prepare with the Work Proxy CV Maker."
+}
