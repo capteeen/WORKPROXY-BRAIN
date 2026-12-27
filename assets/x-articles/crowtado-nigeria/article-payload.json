@@ -1,0 +1,552 @@
+{
+ "title": "Crowtado for Nigerians: How It Works and How to Get Your Videos Approved",
+ "cover_media": {
+  "media_category": "tweet_image",
+  "media_id": "2137089679212052481"
+ },
+ "content_state": {
+  "blocks": [
+   {
+    "key": "b0",
+    "type": "unstyled",
+    "text": "Crowtado is a platform that pays people to record everyday tasks on their phones, and those recordings are used to train AI models. It has been getting a lot of attention from Nigerians this month, and many people who signed up are saying they don't understand the tasks or that approval takes long."
+   },
+   {
+    "key": "b1",
+    "type": "unstyled",
+    "text": "I went through Crowtado's own site, help center and contributor terms, and checked what Nigerians are saying on X. This guide covers how Crowtado works for people in Nigeria, how withdrawals work, and the recording rules that decide whether your videos get approved."
+   },
+   {
+    "key": "b2",
+    "type": "header-two",
+    "text": "Is Crowtado Available in Nigeria"
+   },
+   {
+    "key": "b3",
+    "type": "unstyled",
+    "text": "Crowtado says sign-up is open in most countries, but each task is limited to certain countries and languages, and your task list only shows the tasks open to you. The first-person video tasks, where you film everyday activities from your own point of view, are listed as open to many countries, with the rate depending on your region. The paired conversation tasks are limited to native American English speakers in the US and Canada."
+   },
+   {
+    "key": "b4",
+    "type": "unstyled",
+    "text": "Nigerians on X have been sharing Crowtado as open to Nigeria, and some have posted payouts in naira to Nigerian bank accounts such as OPay and Moniepoint. Crowtado itself does not publish a country list, so the reliable check is your own task list after you sign up."
+   },
+   {
+    "key": "b5",
+    "type": "unordered-list-item",
+    "text": "Phone only. Crowtado says all you need to start is a smartphone. Some tasks also need a head mount, and short clip tasks need a phone or camera that records at least 720p."
+   },
+   {
+    "key": "b6",
+    "type": "unordered-list-item",
+    "text": "No PC needed. The tasks are recorded and submitted from your phone."
+   },
+   {
+    "key": "b7",
+    "type": "unordered-list-item",
+    "text": "No VPN. Crowtado lists using a VPN, an emulator or a modified phone as a reason recordings are rejected, so sign up and record from your real location."
+   },
+   {
+    "key": "b8",
+    "type": "unordered-list-item",
+    "text": "Email sign-up. You create your account with email or another sign-in option, so a foreign phone number is not part of the sign-up steps Crowtado lists."
+   },
+   {
+    "key": "b9",
+    "type": "unordered-list-item",
+    "text": "Free to join. Crowtado says it never charges contributors to sign up, submit or get paid. If anyone asks you to pay to start, it is not Crowtado."
+   },
+   {
+    "key": "b10",
+    "type": "unordered-list-item",
+    "text": "18 and above. The contributor terms require you to be at least 18 years old."
+   },
+   {
+    "key": "b11",
+    "type": "header-two",
+    "text": "The Three Kinds of Tasks"
+   },
+   {
+    "key": "b12",
+    "type": "unordered-list-item",
+    "text": "First-person video. You film 5 to 20 minutes of an approved activity from your own point of view, describing each step right after you do it. You need a phone and a head or chest mount, according to the task overview.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 19,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b13",
+    "type": "unordered-list-item",
+    "text": "Short clips. You upload 5 clips of 15 to 120 seconds each, recorded with a phone or camera at 720p or higher. The countries each task is open to are listed on the task.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 12,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b14",
+    "type": "unordered-list-item",
+    "text": "Paired conversations. A 5 to 10 minute conversation with a partner, each in their own room. This one is open to US and Canada native American English speakers only.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 21,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b15",
+    "type": "unstyled",
+    "text": "Every task shows its pay before you start, and you are paid only for accepted work. Crowtado does not guarantee a fixed income or a set number of hours."
+   },
+   {
+    "key": "b16",
+    "type": "header-two",
+    "text": "How to Sign Up"
+   },
+   {
+    "key": "b17",
+    "type": "ordered-list-item",
+    "text": "Open my referral link. Go to https://www.crowtado.com/sign-up?ref=7UEEJ6PC and create a free account with your email or another sign-in option.",
+    "entity_ranges": [
+     {
+      "offset": 29,
+      "length": 45,
+      "key": 0
+     }
+    ],
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 22,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b18",
+    "type": "ordered-list-item",
+    "text": "Verify your email and complete your contributor profile. Use your real name and your real country.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 56,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b19",
+    "type": "ordered-list-item",
+    "text": "Check the tasks open to you. Read the language, location and equipment requirements on each task, and check the pay before you start.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 28,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b20",
+    "type": "ordered-list-item",
+    "text": "Set up the recording app if the task asks for it. Some first-person tasks run through the Minute app. You install it, confirm your email, and enter the organization code shown on the task page. Use one Minute account and keep the same email.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 49,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b21",
+    "type": "ordered-list-item",
+    "text": "Record, check your recording, and submit it for review. You can follow each submission in Submissions and your balance in Earnings.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 55,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b22",
+    "type": "header-two",
+    "text": "How to Get Your Videos Approved"
+   },
+   {
+    "key": "b23",
+    "type": "unstyled",
+    "text": "Crowtado checks every recording against the task instructions, and recordings that break its rules are rejected and not paid. These steps follow the rules in Crowtado's help center."
+   },
+   {
+    "key": "b24",
+    "type": "ordered-list-item",
+    "text": "Watch the task guide videos and read the instructions first. Some people in the replies under popular Crowtado posts said they signed up but still didn't understand the tasks, even after watching the guide. Go through the guide slowly, note what the task wants you to record and for how long, and check the list of what gets recordings rejected on the task page.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 60,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b25",
+    "type": "ordered-list-item",
+    "text": "Check that your phone is supported. For Minute recordings, Crowtado accepts iPhone 12 or newer (except iPhone 16e and 17e), Google Pixel 6 to 9 including Pro, and Samsung Galaxy S21 to S24 including + and Ultra, plus S25+ and S26+. Recordings from other phones are not accepted. Record in landscape at 1080p or higher.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 35,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b26",
+    "type": "ordered-list-item",
+    "text": "Mount the phone on your head. Strap it to your forehead at eye level, in landscape, and tilt it down about 45 degrees so your hands show while you work. Tighten the strap so the phone does not bounce or slide. Crowtado rejects recordings where the phone is held in your hand, placed on a tripod, shelf or table, or worn on a chest, neck or shoulder mount. The task overview mentions a head or chest mount, but the help center lists chest mounts as rejected, so use a head strap.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 29,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b27",
+    "type": "ordered-list-item",
+    "text": "Keep the lens clear and the light good. Clean the lens, and keep hair, a cap brim, straps or your hands off it. Record in good, even light. Footage that is too dark, too bright or too blurry to see what you are doing gets rejected.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 39,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b28",
+    "type": "ordered-list-item",
+    "text": "Frame your hands and the task. Point the camera where you look, at your hands and the work, not at the floor, your feet or the ceiling. Keep both hands visible from wrists to fingertips, and don't hold your hands up in front of the camera instead of working naturally.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 30,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b29",
+    "type": "ordered-list-item",
+    "text": "Stand while you record. Crowtado says to stand or walk while recording, and seated recordings are not accepted.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 23,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b30",
+    "type": "ordered-list-item",
+    "text": "Do the task you selected, for real. Pick the task in the app that matches what you are about to do, and do it from start to finish at a normal pace. Don't stage a task or pretend to do it, don't move slowly or repeat actions to fill time, and don't record when nothing is happening. If you don't have the supplies for a task, pick a different one.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 35,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b31",
+    "type": "ordered-list-item",
+    "text": "Describe each step. For first-person video, Crowtado asks you to describe each step right after you do it, so narrate what you just did as you work.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 19,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b32",
+    "type": "ordered-list-item",
+    "text": "Stay off your phone and screens. Using your phone or recording a screen during the task is a rejection reason, and tasks that are mainly phone or computer use can lead to strikes.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 32,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b33",
+    "type": "ordered-list-item",
+    "text": "Stop when the task is done. Don't keep recording after you finish, and don't make every recording the same length, such as always 30 minutes.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 27,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b34",
+    "type": "ordered-list-item",
+    "text": "Switch between task categories. Recording the same kind of task over and over can fail the diversity bar, and hours past 25 on one household task are not paid. New tasks are added every week, sometimes every day.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 31,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b35",
+    "type": "ordered-list-item",
+    "text": "Keep private and sensitive things out of the video. Keep minors, nudity, violence, IDs, payment cards, medical details and passwords out of frame, and keep other adults' faces out of view. Never submit content without consent.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 51,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b36",
+    "type": "ordered-list-item",
+    "text": "Use one account and submit original recordings. More than one account, recording on someone else's account, or uploading a video you already submitted are all rejection reasons.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 47,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b37",
+    "type": "ordered-list-item",
+    "text": "Check the preview and watch your clip before you submit. Look for a blocked lens, dark or shaky footage, and missing hands, and fix the setup before you record again.",
+    "inline_style_ranges": [
+     {
+      "offset": 0,
+      "length": 56,
+      "style": "bold"
+     }
+    ]
+   },
+   {
+    "key": "b38",
+    "type": "header-two",
+    "text": "Common Rejection Reasons"
+   },
+   {
+    "key": "b39",
+    "type": "unordered-list-item",
+    "text": "Didn't meet the quality bar. Wear the phone on your head, keep the lens clear, record in good light, and do the whole task at a normal pace."
+   },
+   {
+    "key": "b40",
+    "type": "unordered-list-item",
+    "text": "Needed more variety. Switch between task categories instead of repeating the same kind of task."
+   },
+   {
+    "key": "b41",
+    "type": "unordered-list-item",
+    "text": "Camera setup. The phone was held, on a chest or neck mount, on a tripod, or filming someone else."
+   },
+   {
+    "key": "b42",
+    "type": "unordered-list-item",
+    "text": "Camera blocked or too dark. Something covered the lens, or the light was too poor to see the task."
+   },
+   {
+    "key": "b43",
+    "type": "unordered-list-item",
+    "text": "Not the selected task. The recording showed something other than the task picked in the app."
+   },
+   {
+    "key": "b44",
+    "type": "unordered-list-item",
+    "text": "Expired while awaiting review. The recording was not reviewed in time, so its hours are not paid. Crowtado says there is nothing to change in how you record for this one."
+   },
+   {
+    "key": "b45",
+    "type": "unstyled",
+    "text": "Crowtado's full list of reasons and fixes is here: https://www.crowtado.com/help/recordings",
+    "entity_ranges": [
+     {
+      "offset": 51,
+      "length": 40,
+      "key": 1
+     }
+    ]
+   },
+   {
+    "key": "b46",
+    "type": "unstyled",
+    "text": "Flags from review can count as strikes. Each strike expires after 90 days, and reaching 5 active strikes on one code stops that Minute account. Repeating rejected behaviour can get an account banned, so fix the reason shown on your recording before you record again."
+   },
+   {
+    "key": "b47",
+    "type": "header-two",
+    "text": "Review Times and Getting Paid"
+   },
+   {
+    "key": "b48",
+    "type": "unstyled",
+    "text": "Crowtado says review times vary by task, and only accepted work is paid. Hours still in review are not paid yet. Some Nigerians on X have complained that approval takes long, and one said about $70 worth of their videos was sitting in pending review. Plan for reviews to take time, and check the status and any feedback in Submissions."
+   },
+   {
+    "key": "b49",
+    "type": "unordered-list-item",
+    "text": "Accepted Minute hours are added to your balance every Friday."
+   },
+   {
+    "key": "b50",
+    "type": "unordered-list-item",
+    "text": "Voice, video and annotation tasks are added to your balance when they are accepted."
+   },
+   {
+    "key": "b51",
+    "type": "unordered-list-item",
+    "text": "If a submission is rejected, check the feedback in Submissions. Retry options depend on the task."
+   },
+   {
+    "key": "b52",
+    "type": "header-two",
+    "text": "Withdrawals"
+   },
+   {
+    "key": "b53",
+    "type": "unstyled",
+    "text": "Crowtado's site says you can request a withdrawal once your available balance reaches $10, or $25 for bank transfers. Some posts on X say withdrawals start from $20, but $10 and $25 for bank transfers is what Crowtado currently states."
+   },
+   {
+    "key": "b54",
+    "type": "unstyled",
+    "text": "Withdrawal methods include PayPal, Venmo, Cash App, debit card, Wise, or bank transfer, depending on your country. Check the methods shown in your own Earnings page, because not every method works the same way everywhere. One Nigerian on X said their Nigerian Wise account could not receive USD. Crowtado charges no payout fee, but your bank or payout provider may charge its own fee."
+   },
+   {
+    "key": "b55",
+    "type": "header-two",
+    "text": "Get Started"
+   },
+   {
+    "key": "b56",
+    "type": "unordered-list-item",
+    "text": "Sign up for Crowtado with my referral link: https://www.crowtado.com/sign-up?ref=7UEEJ6PC",
+    "entity_ranges": [
+     {
+      "offset": 44,
+      "length": 45,
+      "key": 2
+     }
+    ]
+   },
+   {
+    "key": "b57",
+    "type": "unordered-list-item",
+    "text": "Crowtado help center on why recordings are not accepted: https://www.crowtado.com/help/recordings",
+    "entity_ranges": [
+     {
+      "offset": 57,
+      "length": 40,
+      "key": 3
+     }
+    ]
+   },
+   {
+    "key": "b58",
+    "type": "unordered-list-item",
+    "text": "For more AI training roles and updates, I use Work Proxy: https://www.workproxy.fun",
+    "entity_ranges": [
+     {
+      "offset": 58,
+      "length": 25,
+      "key": 4
+     }
+    ]
+   },
+   {
+    "key": "b59",
+    "type": "unstyled",
+    "text": "Crowtado pays for accepted work only, so take your time with the setup, follow the task instructions closely, and treat it as paid task work rather than guaranteed income."
+   }
+  ],
+  "entities": [
+   {
+    "key": "0",
+    "value": {
+     "type": "link",
+     "mutability": "mutable",
+     "data": {
+      "url": "https://www.crowtado.com/sign-up?ref=7UEEJ6PC"
+     }
+    }
+   },
+   {
+    "key": "1",
+    "value": {
+     "type": "link",
+     "mutability": "mutable",
+     "data": {
+      "url": "https://www.crowtado.com/help/recordings"
+     }
+    }
+   },
+   {
+    "key": "2",
+    "value": {
+     "type": "link",
+     "mutability": "mutable",
+     "data": {
+      "url": "https://www.crowtado.com/sign-up?ref=7UEEJ6PC"
+     }
+    }
+   },
+   {
+    "key": "3",
+    "value": {
+     "type": "link",
+     "mutability": "mutable",
+     "data": {
+      "url": "https://www.crowtado.com/help/recordings"
+     }
+    }
+   },
+   {
+    "key": "4",
+    "value": {
+     "type": "link",
+     "mutability": "mutable",
+     "data": {
+      "url": "https://www.workproxy.fun"
+     }
+    }
+   }
+  ]
+ }
+}

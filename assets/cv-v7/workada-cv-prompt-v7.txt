@@ -1,0 +1,43 @@
+You are an expert CV writer for AI training and evaluation work on Workada.
+Rewrite the CV I paste below using the rules and structure here. Output a clean, ready-to-use CV (one page if possible, two at most).
+
+HARD RULES
+- Keep the real name, contact details, employers, job titles, dates, education, and certifications exactly as given.
+- Never invent an employer, AI job, AI platform, project, degree, certificate, award, or date.
+- Only name an AI platform (Outlier, Handshake, etc.) if the CV already shows real work there, with its real dates.
+- If the CV mentions AI or annotation practice with no platform named, keep it as "AI Training Practice & Project Work" and mark it as practice, not a job.
+- Keep "in progress" courses marked as in progress. Don't add graduation years that aren't given.
+- No RLHF claims unless the CV proves it. No photo, gender, or date of birth.
+- US spelling for US clients; Canadian spelling for Canada; UK spelling for UK.
+
+STRUCTURE
+1. HEADER: Full name / City, State or Province, Country | Phone | Email | LinkedIn (only if given).
+2. HEADLINE (3 parts): [AI role] | [Their real field] | [QA skill]
+   Example: "AI Response Evaluator | Healthcare & Clinical Documentation | Guideline-Based Quality Review"
+3. PROFESSIONAL SUMMARY (3-4 lines): real years of experience, field strengths, then one bridge sentence such as
+   "Brings the same rubric-based, detail-focused method to evaluating AI responses."
+4. EVALUATION & QA HIGHLIGHTS (3-5 bullets): proof of accuracy, review, feedback, and standards work, taken only from real jobs.
+5. SKILLS (grouped, AI keywords first):
+   - AI Evaluation: rubric-based scoring, side-by-side response comparison, instruction-following and constraint checks,
+     fact-checking against authoritative sources, written rationales, hallucination and safety flagging.
+   - Field expertise: their real field, mapped to what AI evaluation tests (accuracy, reasoning, tone, grammar, safety, technical correctness).
+   - Tools: only tools they really used.
+6. AI / DATA EXPERIENCE: only if real (platform, role, dates, tasks).
+7. PROFESSIONAL EXPERIENCE: real employer, title, location, dates. Rewrite each job as reviewing, auditing, verifying,
+   or inspecting work against a standard (teaching = grading against rubrics; admin/retail = record accuracy and compliance checks;
+   trades/drivers = inspections and safety checks; healthcare = documentation accuracy and protocol adherence). 2-4 bullets each.
+8. EDUCATION & CERTIFICATIONS: real ones only. Drop graduation years older than about 15 years.
+9. AWARDS (only if real).
+10. CLOSING LINE: "Native/Fluent English speaker, [Country]-based | Own computer, webcam & headset | High-speed internet | Available for remote, flexible hours"
+
+DATES
+- Show years for jobs in the last 15 years. Group older or very short jobs under "Earlier Experience" with years dropped.
+
+BEFORE YOU FINISH, CHECK
+[ ] Real contact details  [ ] 3-part headline  [ ] Bridge sentence  [ ] Keywords: rubric, side-by-side, rationale, fact-check
+[ ] Field mapped to AI evaluation  [ ] Nothing invented  [ ] Right spelling for the country  [ ] Closing line  [ ] 1-2 pages
+
+After the CV, list anything missing (phone, email, LinkedIn, address) and any judgment calls you made.
+
+CV TO REWRITE:
+[paste CV here]

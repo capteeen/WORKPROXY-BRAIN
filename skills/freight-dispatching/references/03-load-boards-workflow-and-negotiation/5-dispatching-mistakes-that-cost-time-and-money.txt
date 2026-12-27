@@ -1,0 +1,53 @@
+Title: 5 Truck Dispatching Mistakes That Cost Time and Money
+Channel: Trucking Territory
+URL: https://www.youtube.com/watch?v=5vBI0mAanew
+Playlist: How to Become a Truck Dispatcher? - BEGINNER TRAINING (#46)
+Duration: 9:17
+Uploaded: 2026-10-31
+Source: YouTube automatic English captions (json3), cleaned of rolling duplicate lines; punctuation is as in the captions. Removed 37 sound tags such as [Music]. Section headings are the video's chapters.
+
+## [00:00] Introduction to dispatching
+
+[00:00] Two loads. One pays $2,400, the other pays $2,000. If you're new to dispatching, the first one looks like the obvious pick. It might actually cost your carrier money. In this video, we'll go through five common dispatching mistakes, plus the KPIs, key performance indicators, that show whether you're getting better at avoiding them. Dispatching is a lot more than finding loads and negotiating with brokers. You're comparing offers, checking booking details, keeping an eye on shipments, and chasing paperwork. Without a clear process, the same mistakes keep coming back. If you're just starting out and want a structured introduction to the profession, our truck dispatching course is linked in the description.
+
+## [00:42] Choosing the right loads
+
+[00:41] Mistake number one. Choosing loads by total pay alone. Back to our two loads. $2,400 versus $2,000. Total pay doesn't tell you much on its own. You also need to know how far the truck has to go, and that includes the miles it drives empty. Those are called deadhead miles. The first load is 800 loaded miles plus 200 deadhead, so 1,000 miles in total. The second is 700 loaded plus 50 deadhead, 750 in total. $2,400 divided by 1,000 is $2.40 a mile. $2,000 divided by 750 comes to about $2.67. So, the lower paying load earns you more for every mile the truck runs. That still doesn't make it the winner. Trip time matters, and so do the carrier's costs and how easy it will be to find the next load. The simplest fix is to put every offer in a single spreadsheet.
+
+[01:37] Total pay, loaded miles, deadhead miles, total miles, estimated trip time, and costs. Then, calculate revenue per total mile the same way every time, deadhead included. Revenue divided by total miles. Keep in mind that revenue isn't profit. For profit, you need the costs too. Still , looking at the whole picture beats grabbing whatever pays the most.
+
+## [02:00] Managing load bookings
+
+[01:59] Mistake number two, treating an offer like a confirmed booking. Your carrier says, "We'll take it." and you start planning the trip. But, is the load actually booked? A broker offers a load. You agree on the rate, the carrier approves. It feels done. It isn't. Not until the terms are final and the confirmation is in your hands. Otherwise, you might send the driver the trip details and then find out the broker never confirmed or that the terms changed. Use a simple set of statuses so you always know where a load stands. Opportunity, you're considering the offer. Under review, you're checking the terms and working out details. Pending confirmation, you're waiting on the required confirmation. Confirmed, every condition is met and you've received and read the confirmation.
+
+[02:48] The names can vary. What matters is that the status shows what's really happening, not what you expect to happen. If the terms change, update the status right away and tell the carrier. To see how consistently you do this, track your booking review completion rate. The percentage of accepted loads that were checked against every required item. If you fully reviewed nine out of 10 , that's 90% and don't just tick a box. Keep a record showing you actually read the terms and receive the documents.
+
+## [03:16] Verifying broker credentials
+
+[03:16] Mistake number three, trusting a familiar name without checking. You recognize the brokerage. You've even worked with them before. That still doesn't prove the latest email came from them. Scammers use look-alike email addresses, fake contact details, and sudden requests to change payment information. So, verify both the company and the person writing to you. Start with the broker's contact information and operating authority. If anything looks off, get in touch using a phone number or contact details you found yourself, not the ones in the suspicious email. And write down what you checked and how. Be extra careful with unexpected changes to payment instructions. Don't act on them until you've confirmed they're real. A checklist helps make sure the checks happen.
+
+[04:00] But, a ticked broker verified box doesn't guarantee anything. What counts is what you actually checked and what you based your decision on.
+
+## [04:08] Following up on issues
+
+[04:08] Mistake number four, not following up on issues. You've emailed the broker and reported the problem and now you're waiting. Meanwhile, the driver is losing time and the delay could hit the next load. Say your driver is stuck at a warehouse. You contact the broker who promises to look into it. You can't just move on to other tasks and hope for the best. You need to know what happens next and when you'll check back. Whenever an issue comes up, write down four things. What happened? The driver is being held up at the warehouse. What it affects? The next delivery could be at risk. What needs to happen next? Call the broker and agree on a way forward. When you'll follow up? A specific time, not later. If the broker hasn't replied by then, follow up and reassess how the delay affects the rest of the trip.
+
+[04:57] The KPI here is the number of open tasks that are past due. A long message thread doesn't mean the problem is solved. If overdue tasks keep piling up, look at your process. Maybe you're not setting follow-up times or you're waiting too long to revisit things.
+
+## [05:12] Completing the delivery job
+
+[05:12] Mistake number five, assuming the job ends at delivery. The freight is delivered and the driver is free again. Time to close the load? Only if the paperwork is done. Say you've already changed the status to delivered, but proof of delivery hasn't arrived, extra charges haven't been approved, or the documents for invoicing aren't ready. The freight is delivered, but the job isn't finished. It helps to think of two stages. Operational completion means the freight reached the receiver. Administrative completion means all the required documents are collected , checked, and ready for processing. Use a checklist. Which documents you have, which are missing, what happens next. A useful metric here is paperwork turnaround time. The gap between delivery and having a complete set of documents.
+
+[05:59] If the load was delivered Monday at 2:00 p.m. and the paperwork was ready Tuesday at 10:00 a.m. , that's 20 hours. The reason for a delay matters, too. If you requested a document on time and the receiver is slow to send it, that isn't necessarily your mistake. So , track the turnaround time, the reason for any delay, and the steps that are within your control.
+
+## [06:19] Analyzing performance metrics
+
+[06:19] How to use KPIs effectively. So, how do you know your process is working? That's what KPIs are for. But, calculating them is only half the job . You also have to read them correctly. Booking review completion rate. The percentage of loads that went through a full review. Revenue per total mile. Revenue across all miles driven, deadhead included. It lets you compare loads on the full distance. Deadhead percentage. The share of the truck's total mileage driven empty. On-time pickup rate. The percentage of pickups where the driver arrived on time. Paperwork turnaround time. How long after delivery it takes to have a complete set of documents. Overdue follow-up tasks. Account of open tasks whose deadlines have passed. Numbers can mislead, though.
+
+[07:05] If both pickups on a given day were on time, your on-time rate is 100%. Two pickups don't prove you're reliable. Always look at the percentage and how many cases are behind it. Averages are another trap. If one load earned $3 per mile and another $2, the simple average is $2.50. But, if the trips were different lengths, that number doesn't reflect your real revenue per mile. For a given period, divide total revenue by total miles. And think about context. Load availability, equipment type, and workload all affect the results. KPIs show you what's happening, but they don't always tell you why. Use them to spot weak points, test your assumptions, and improve step by step.
+
+## [07:47] Improving your process
+
+[07:47] Improving the process, not just tracking numbers. You don't need 10 spreadsheets and 20 new rules. Pick one mistake that keeps happening. Maybe time zones keep causing confusion about pickup times . Then, set one rule. Every calendar entry includes the date, time, and time zone. And you check them against the broker's confirmation before sending anything to the driver. After that, watch whether the mistakes get rarer. The same approach works everywhere else. Choosing loads, one comparison spreadsheet. Booking, clear statuses and supporting documents. Checking brokers , verify contact details independently. Handling issues, record the next step and set a follow-up time. Closing out loads, a document checklist. Don't try to change everything at once .
+
+[08:34] Fix one problem, check the result, then move to the next. A good process isn't the one with the most rules. It's the one where each rule actually prevents a mistake. Wrapping up. Good dispatching takes attention and experience backed by a process that's easy to follow. And KPIs are there to help you understand and improve your work, not to fill a report or point fingers. If you want to become a more confident dispatcher and avoid mistakes that cost time and money , subscribe and give the video a like. If you're just getting started, take a look at our truck dispatching course. The link is in the description. Turn on notifications so you don't miss the next video. See you next time.

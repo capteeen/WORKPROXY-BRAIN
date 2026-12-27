@@ -1,0 +1,59 @@
+Title: Starting an Independent Dispatch Business: A 2023 Walkthrough
+Channel: Trucking Territory
+URL: https://www.youtube.com/watch?v=jVttxiI0DHQ
+Playlist: How to Become a Truck Dispatcher? - BEGINNER TRAINING (#32)
+Duration: 12:34
+Uploaded: 2023-03-24
+Source: YouTube automatic English captions (json3), cleaned of rolling duplicate lines; the captions had no punctuation, so punctuation and sentence capitals were restored automatically. Removed 10 sound tags such as [Music]. Section headings are the video's chapters.
+
+## [00:00] Open Dispatch Company
+
+[00:06] Have you ever dreamed of opening your own company, but you just didn't know where to start? I'm sure most Americans did so. Today we will show you everything you need to know to open a truck dispatching company in the US. By the end of this video you will learn what business structures and name to pick, how to register an LLC and what documents and procedures are required, what permits might be needed to operate as an independent dispatcher, as well as what insurance could be useful. We will also cover taxes, bank accounts and load boards. So everything you need to know is in this video. If you stay until the end, you will find a breakdown of all the costs involved. So stick around and join the trucking world right 
+
+[01:03] The first step in opening a dispatch company is to pick a company name and a business structure foreign name.
+
+## [01:11] Business Structure and Name
+
+[01:16] There are two main tips to keep in mind: use industry keywords so users can find and remember your business, and be careful with your wording. Avoid words like tracking or truck. If you only offer dispatch Services. These terms can cause issues when registering your business and opening a bank account, as trucking companies may require additional documents and permits. When it comes to choosing the business structure, I suggest you look at the structures that are most common in the dispatching companies. Usually, dispatching services are registered as LLCs or corporations. But how do we know which business structure is best for our company? Well, it all depends on the business plan you have in mind. For instance, if you plan on operating as a one-person company or a freelance independent dispatcher, then an LLC might be the better choice.
+
+[02:12] Now, only does it require less paperwork at the registration, but it also offers more flexibility in business management and avoids double taxation. On the other hand, if you are planning on building a large company with multiple shareholders and the ability to sell stocks, then a corporation might be the better choice. But keep in mind that a corporation comes with mandatory annual meeting and the obligation to build a board of directors. The second step in opening a dispatch company is filling the articles of organization.
+
+## [02:49] Articles of Organization
+
+[02:53] These documents outline important details about the company, including its name, purpose, structure and management. To file the articles of organization, you will need to have several things prepared. This includes the completed articles of organization form. The filling fee, which varies from 50 to 500 depending on the state. Information about your registered agent, which can be an individual or a professional service authorized to receive your legal documents on behalf of the LLC. The cost of a professional service for a registered agent can rent around 89 to 99 dollars per year. Make sure you have all of these points ready, or check your Secretary of State website to find out what information is needed to file the articles of organization.
+
+[03:49] But if you're unsure which state to register your LLC in, check out our video about for tips on picking the right one. The next step you should take to register a dispatch company is get the Ein, meaning the employer identification number, also known as the federal tax identification number.
+
+## [04:11] Get your EIN
+
+[04:14] This nine digit number is assigned by Internal Revenue Service, IRS, to businesses operating in the United States for tax purposes. There are several ways to obtain your EIN from the IRS. The first one is online, which is the easiest and fastest way to apply for an EIN. You could also apply by mail, by completing form as as for and mailing it to the appropriate IRS address, by facts, if you need your EIN immediately, and by phone calling the IRS business. Regardless of which option you choose to apply for, the process of obtaining an EIN is free of charge. You do not need an IRS account to obtain the employer identification number, but here is what you will need to apply for it: foreign for your business, a business address where you can receive mail, a business structure, the reason for applying for the Ein.
+
+[05:20] Also the responsible party information — and this is typically the person that controls, manages or directs the business — and other information. You may be asked to provide additional information, such as the number of employees, the type of goods or services your business provides and the date your business started. When you're setting up an LLC, one of the important things you will need to do is create an operating agreement.
+
+## [05:51] Operating Agreement
+
+[05:54] This legal document outlines how your LLC will be run, including who owns the company and who is in charge, and how everything will work. Even if you are the only person in your LLC, it's still a good idea to have an operating agreement. It helps to establish guidelines and avoid potential disputes with any future Partners or investors. Getting an operating agreement is pretty straightforward because it's a contract. You can make it by yourself using templates that are available online. You can hire a lawyer or use a business information service to help you out. Of course, if you make one yourself, you won't have to pay a dime. Well, if you use a business formation service, there might be a fee involved, which we will mention near the end of a video.
+
+[06:46] Now that you've opened your company, you're good to go right. No, you need to check if there are any permits or licenses. You need to operate legally as a truck dispatcher.
+
+## [07:00] Permits and Licenses
+
+[07:04] You don't normally need any mandatory permits or authority, like Brokers do. However, you must be careful and avoid engaging in broker activities such as negotiating with strippers directly, accepting or taking compensation from the broker or factoring company, arranging a freight delivery for a motor carrier with a written contract, accepting a shipment without having a truck and then attempting to find one, being named a party on the shipping contract, or soliciting the open market for the carriers for a specific shipment. So make sure to avoid this activity, otherwise you might face civil penalties of up to ten thousand dollars for each violation. The next important thing to talk about is taxes and insurance, and I'd say that dispatching companies got lucky on this one.
+
+## [08:02] Taxes and Insurance
+
+[08:09] As an independent drug dispatcher who does not own any trucks, you may not be required to have any mandatory insurance, but there are some types of insurance that you might want to consider, like the professional liability insurers, which protects you in case you are found responsible for damages caused by a truck driver you have contracted with, and it is about 708 dollars per year, plus the Workers Compensation Insurance if you have employees, which will cost you on average about 223 dollars per year. You also don't need to pay particular taxes like ifta, UCR or IRP if you don't own a truck or have an emcee and Dot number, but if you're part of an LLC, you might need to pay self-employment tax, which is about 15.3 percent, and it split into two parts: 12 and 4 percent were old age and disability insurance and 2.9 percent for Hospital Insurance.
+
+[09:16] Once you have completed the registration and insurance processes for your business, it is important to open a bank account to manage your finances effectively.
+
+## [09:31] Bank Account and Load Board
+
+[09:31] Opening a bank account for your LLC in the U.S requires several documents to establish your business identity and comply with the banking regulations. This documents typically include a copy of your llc's articles of your organization, Ein, the operating agreement, business license and the identification document of the llc's owners. Some banks may also require additional documents, such as a business plan and a financial statement. As for the cost, many banks offer free business checking account with no monthly maintenance fees. However, there may be fees for certain transactions or account features, such as wire transfers, overdraft protection or cash deposits. Now that you've completed the final step in establishing your dispatch company, all that's left to do is subscribe to a load board and you're ready to get started.
+
+[10:34] There are several reputable load boards available, such as dat, which costs around a hundred and eighty dollars per month, or truck stop, for at least 39 as basic coverage, and we can finally get to our bonus. We promised to show you the full estimated price you will need to have in mind when registering your business and a breakdown of all the costs.
+
+## [10:54] ALL THE COSTS
+
+[11:02] And here it is. For the articles of organization, we chose the average price, since it's so different in every state. Then we chose the biggest price for the registered agent, which is 99 per year, but it can also be zero dollars if you already have an agent. And the other prices are all as mentioned before, which got us to a total cost of a thousand five hundred twenty four dollars. But, of course, if you think that you still need help with registering your business and you decide to use a business formation service, this will cost you about three hundred dollars more, which will raise our total cost to a thousand eight hundred twenty four dollars. Also, if you're a beginner dispatcher, where you don't know anything about dispatching at all, we have a full course to prepare you for everything you need.
+
+[12:02] This might add a little to the total spending, but will save you from spending much more in the long run. If you're interested in joining the trucking World easily without too many complications, check out the link in the description. But also like this video And subscribe to our Channel, because we post useful educational content every week.
