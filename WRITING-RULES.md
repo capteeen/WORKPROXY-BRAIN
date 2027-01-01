@@ -40,6 +40,8 @@ Any post promoting the Live Interview Copilot (https://www.workproxy.fun/intervi
   2. `ref-2-bold-engraving-red.jpg` — bold high-contrast magazine engraving.
   3. `ref-3-dark-split-showcase.jpg` — dark split-screen showcase with pill badge and 2x2 visual grid.
   4. `ref-4-cream-poster-badges.jpg` — off-white poster layout with bold stacked typography, halftone dots and 3D hanging objects.
+  5. `ref-5-indigo-earnings-chart.jpg` — flat indigo earnings chart with a large white total and fading lavender bars (added 29 Dec 2026). Borrow the look; do not copy another person's name or earnings.
+- If the article is about a specific platform, Jafar may want that platform's own theme, style and logo instead of the editorial references. On 28 Dec 2026 he corrected a Mercor banner: "NOT THE BANNER SHOULD HAVE MERCOR THEME AND STYLE" and asked for the Mercor logo.
 - Crop screenshots so nothing sensitive shows (personal links, emails, IDs).
 - Examples of finished articles: `assets/x-articles/`.
 - On X, do not use the direct Begun referral link (`app.begun.com/refer/...`) — X flags it. Link https://www.workproxy.fun/jobs instead.

@@ -1,6 +1,6 @@
 # PRODUCTS AND LINKS
 
-Prices checked on the live site on 28 December 2026. All prices are in Nigerian Naira (NGN).
+Prices checked on the live site on 28 December 2026 and rechecked on 1 January 2027. CV Maker stayed ₦5,000. Master Class and Dispatch Bible stayed ₦30,000, shown discounted from ₦50,000. Proxies still say Coming Soon. `/earn` still returned 404. All prices are in Nigerian Naira (NGN).
 
 ## Work Proxy products
 
@@ -14,6 +14,8 @@ Prices checked on the live site on 28 December 2026. All prices are in Nigerian 
 | Referral program (Earn) | https://www.workproxy.fun/earn | — | 10% commission on every real referred sale (Master Class, CV creation, etc.), referral balance dashboard, **₦10,000 minimum withdrawal**. **Not live yet** (`/earn` returned 404 on 28 Dec 2026). See `OPEN-WORK.md`. |
 | Jobs board | https://www.workproxy.fun/jobs | Free | Aggregated AI training roles. Use this link on X instead of direct referral links that X flags. |
 | Assessment Practice | https://www.workproxy.fun/assessment-practice | — | Do not promote leaked answer sheets (see standing boundaries in `CONTEXT.md`). |
+| Free AI Deals | https://www.workproxy.fun/ai-deals | Free | Added by PR #51 on 30 Dec 2026: verified free plans and credits. |
+| Free CV credits (admin) | https://www.workproxy.fun/admin/cv-credits | — | Added by PR #52 on 30 Dec 2026 so Jafar can grant CV credits that do not count as sales. |
 | Proxies / phone numbers / OTP | https://www.workproxy.fun/proxies | — | Built but marked **Coming Soon**; purchases disabled. |
 
 Payments run through the Work Proxy wallet (Fund Wallet via Bachs) or Bachs checkout.

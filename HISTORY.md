@@ -1,4 +1,4 @@
-# HISTORY — chronological record of the Workproxy chat (7–28 Dec 2026)
+# HISTORY — chronological record of the Workproxy chat (7 Dec 2026 – 1 Jan 2027)
 
 Times are WAT (Africa/Lagos). The full message-by-message log is in `history/chat-log.md`. PR numbers refer to https://github.com/capteeen/workproxy.
 
@@ -79,7 +79,7 @@ Times are WAT (Africa/Lagos). The full message-by-message log is in `history/cha
 - X comment replies: Jafar asked to reply to comments on his posts from the week. 47 replies were drafted from 24 posts (skipping already-answered, spam and ~15 account-sharing comments). "Post all" → reply cards were loaded for Jafar to tap. A reply containing the direct `app.begun.com/refer/...` link was blocked by X, so it was redrafted with https://www.workproxy.fun/jobs. X hit a temporary ~3-minute rate limit after rapid replies. See `OPEN-WORK.md` for what remains.
 
 ## 28 December 2026 — Begun support, Mercor worldwide roles, handoff
-- ~00:22–00:26: email to `support@begun.com` drafted at Jafar's request about Persona failing to verify his ID and asking to reopen verification; sent from lmnjfar@gmail.com after approval. Jafar said YES to watching the inbox for Begun's reply → **Watch Begun Support Persona Reply** routine active.
+- ~00:22–00:26: email to `[email redacted]` drafted at Jafar's request about Persona failing to verify his ID and asking to reopen verification; sent from lmnjfar@gmail.com after approval. Jafar said YES to watching the inbox for Begun's reply → **Watch Begun Support Persona Reply** routine active.
 - Jafar asked for Mercor roles a Nigerian can apply for. 15 open roles checked, 4 region-restricted dropped, **11 live worldwide / no-location-restriction Mercor roles** sent (listed below).
 - Jafar: put fully remote, no-location-restriction roles in their own section at the top of `/jobs` (pages 1–3), for Mercor, Outlier and all other AI training platforms. He sent his Mercor referral link `https://t.mercor.com/lfGSE`. The `/jobs` worldwide-first upgrade was started with a coding agent, the daily job hunter was updated to prioritize worldwide roles with that link, and a worldwide job hunt across Outlier and other platforms was started.
 - Jafar asked for a GitHub repo with everything so he can switch to another assistant ("DOT") if credits run out, then clarified: "IT SHOULD BE EVERYTHING ABOUT THIS CHAT". He created the empty private repo https://github.com/capteeen/WORKPROXY-BRAIN.
@@ -114,3 +114,40 @@ All remote, paid weekly as an independent contractor via Stripe or Wise. Mercor 
 - Always use Jafar's own referral links (never ExpertWoka's).
 - Course images only from openly licensed sources (CC BY / CC0) with credits.
 - Nothing posted, sent or scheduled without Jafar's approval.
+
+## 28 December 2026 (after the first backup) — handoff repo, Mercor article, finance report
+
+- Jafar sent https://github.com/capteeen/WORKPROXY-BRAIN. The 136-file secret-free bundle was opened as PR #1. He asked for a weekly update, and **Weekly WORKPROXY-BRAIN Backup Sync** was set for Fridays around 6:00 PM WAT. He replied "merge", and PR #1 was merged into `main` at 00:56 WAT. GitHub showed the repo as public; that was still true on 1 Jan 2027.
+- Jafar asked for a tweet/article on the 11 worldwide Mercor roles. He corrected the cover: "NOT THE BANNER SHOULD HAVE MERCOR THEME AND STYLE" and "WITH MERCO LOGO ON IT". The Mercor-themed article was saved as an unpublished X Article draft. He then said "promote node maven too", and NodeMaven was added with https://go.nodemaven.com/CryptoCaptain, `CAPTAIN35` and `CAPTAINPLUS`. He asked for a caption.
+- The worldwide job hunt found 18 verified worldwide or Nigeria-open roles outside Mercor. Outlier had zero Nigeria-eligible listings among 21 open roles.
+- `/jobs` worldwide-first upgrade opened as **PR #45**. Preview was green. It was still unmerged on 1 Jan 2027, waiting for Jafar to say "push".
+- Weekly finance report for 21–27 Dec 2026: customer money in **₦30,100** from 4 wallet top-ups, nothing out, net **₦30,100**. ₦1,015,000 of manual admin wallet credits was excluded.
+- Jafar asked to give `[email redacted]` 2 hours of interview time. 120 minutes were added. He then said "Send it using resend". The notice was sent from `Work Proxy <onboarding@workproxy.fun>`.
+- Giveaway drafted: 10 people get 30 minutes of Interview Copilot credit and 2 CV creation credits. Entry: sign up on Work Proxy and comment the registration email.
+- 28 Dec campaign email: 50 sent, 0 failed, CV Maker promo `CV50`.
+- Jafar tested the Interview Copilot by voice, asking the assistant to act as an interviewer.
+
+## 29 December 2026 — proxy article, banner reference, interview transcript
+
+- Jafar asked for the Interview Copilot transcript. It is not stored; only setup and remaining time are saved.
+- He asked to find Binance VIP 3 people so they could trade under him. The assistant held off because Binance referral commission stops at VIP 3.
+- He asked for an X Article on how to set up a proxy and the three ways to use one, promoting NordVPN. When asked which brand, he chose "NodeMaven, with my referral link". The draft was saved unpublished, with NodeMaven link and codes. He asked for a caption.
+- He added the indigo earnings-chart banner as a design reference (`assets/x-article-banner-refs/ref-5-indigo-earnings-chart.jpg`).
+
+## 30 December 2026 — giveaway winners and free CV credits
+
+- Jafar asked to pick 10 commenters from https://x.com/cryptcaapo/status/2137522520064414173, give 30 minutes of interview credit and 2 CV credits, tweet the winners, and email them with Resend in Work Proxy branding.
+- He chose 10 at random from the 12 registered commenters, interview time now and CV credits later, then approved sending the winner emails and pushing PR #52.
+- All 10 received 30 minutes of Interview Copilot time. Winner emails were delivered. **PR #52** added free CV credits, and each of the 10 winners then received 2 CV credits.
+- Winners named in the draft tweet: @useey3332 @0xsuso1 @calveenp @AhmadTashas @NASIRISIAKh @maadu_sm @force_5x @k4y_633 @MrNep_USO @VictorNkrumah11.
+- He asked for an X Article on using the Interview Copilot, with screenshots, noting Chrome only. The assistant declined a guide for using it to get answers during live hiring interviews, and offered a preparation article instead.
+- **PR #51** (AI Deals) merged 30 Dec 2026. **PR #53** (Interview Copilot rehearsal coaching) merged 30 Dec 2026.
+
+## 31 December 2026 – 1 January 2027 — Begun decision, Nigerian generalist roles, TikTok script
+
+- 31 Dec: Begun Support said identity verification was rejected, the decision is final, and the account would be offboarded. The reply watch was stopped.
+- Jafar asked for 3 generalist AI training roles Nigerians can apply for, plus a tweet, then asked to list them on Work Proxy and use the Work Proxy job links. Three roles were added and tagged worldwide: OpenTrain AI Trainer Generalist, Rise Data Labs Reviewer, and OpenTrain Evaluator. The micro1 U.S. Lawyer role had been flagged as worldwide by mistake and was corrected to U.S.-qualified lawyers only.
+- 1 Jan: Jafar asked the assistant to start applying for an AfterQuery role. The assistant advised holding off because AfterQuery cannot pay Nigerian bank accounts.
+- Daily scout drafted posts around a remote-job cold-email post. A new worldwide micro1 role, Visual Content Evaluator ($25–$45/hr), was added: https://www.workproxy.fun/jobs/micro1-visual-content-evaluator-8f13d6
+- Jafar asked for a TikTok script from https://x.com/treyvijay/status/2138267458964451503, then said "The hook work on the hook". Stronger hook options were sent. Nothing was posted.
+- **PR #54** expanded professional domain preparation to 127 role profiles (merged 31 Dec 2026).

@@ -1,6 +1,6 @@
 # WORKPROXY-BRAIN — Start Here for Any AI Assistant
 
-This repository is Jafar Liman's handoff pack for **Work Proxy** (https://www.workproxy.fun) and his social media work on X (@cryptcaapo), TikTok and Telegram. It was assembled on 28 December 2026 from the Workproxy assistant chat so that any other AI assistant (for example "DOT") can pick up the work without losing context, rules, skills, routines or reference assets.
+This repository is Jafar Liman's handoff pack for **Work Proxy** (https://www.workproxy.fun) and his social media work on X (@cryptcaapo), TikTok and Telegram. It was first assembled on 28 December 2026 and refreshed on 1 January 2027 from the Workproxy assistant chat so that any other AI assistant (for example "DOT") can pick up the work without losing context, rules, skills, routines or reference assets.
 
 **It contains no passwords, API keys, tokens, database URLs, cookies or session files.** Anything secret (Bachs keys, Supabase connection, Resend key, admin logins) lives only in Vercel / Supabase / the assistant's secret store and must be supplied separately by Jafar.
 
@@ -16,14 +16,18 @@ This repository is Jafar Liman's handoff pack for **Work Proxy** (https://www.wo
    - `skills/freight-dispatching/` — US freight dispatching playbook plus 43 organized training transcripts in `references/`.
    - `skills/tiktok-script-voice/` — Jafar's TikTok script voice (modeled on @_ghoziee), including his outro.
 8. **`assets/`** — reference files:
-   - `assets/x-article-banner-refs/` — the 4 editorial cover styles to match for X Article banners.
+   - `assets/x-article-banner-refs/` — the editorial cover styles to match for X Article banners, including the indigo earnings-chart style added on 29 Dec 2026. A banner for a specific platform may instead use that platform's own theme and logo (Mercor correction, 28 Dec 2026).
    - `assets/social-team/` — `voice.md`, `brand.md`, `scout-notes.md` (winning X style), the Analyst CSV script, the Designer cover scripts, and the 27 Dec scout output.
    - `assets/cv-style-ref/` — the CV layout Jafar wants the CV Maker output to match.
    - `assets/cv-v7/` — the V7 CV prompt and template, the older V6 prompt, and saved TikTok scripts.
-   - `assets/x-articles/` — the X Articles drafted in this chat (Begun, Begun for Nigerians, Crowtado, DataAnnotation, US freight dispatching), as readable `article.md` plus the original payload and cover.
+   - `assets/x-articles/` — the X Articles drafted in this chat (Begun, Begun for Nigerians, Crowtado, DataAnnotation, US freight dispatching, Mercor Nigeria, and the proxy setup guide), as readable `article.md` plus covers and images where saved.
    - `assets/jobs/` — the 26 Dec 2026 list of Work Proxy roles open to Nigeria.
    - `assets/tiktok-voice-refs/` — @_ghoziee transcripts used by the TikTok voice skill.
-9. **`history/chat-log.md`** — the full Workproxy chat (7–28 Dec 2026), user and assistant messages in order, with secrets redacted.
+9. **`history/chat-log.md`** — the full Workproxy chat (7 December 2026 – 1 January 2027), user and assistant messages in order, with secrets and internal system prompts redacted.
+
+## Backup status
+
+Initial [PR #1](https://github.com/capteeen/WORKPROXY-BRAIN/pull/1) was merged into `main` on 28 December 2026 at 00:56 WAT, after Jafar said "merge". This refresh is the first weekly sync. GitHub still reported the repository as **public** on 1 January 2027, even though the handoff notes call it private.
 
 ## Ground rules for any assistant working with Jafar
 
