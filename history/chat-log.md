@@ -3545,7 +3545,7 @@ Upgrading your Dispatching TikTok plan now with the 2-lane daily system (1 wide 
 
 ### [590] Jafar — 2026-12-21 20:22 WAT
 
-Make me a cv using v7 for this : SHAMSO OMAR Largo, MD, USA (301) 555-0194 S.mohamed.omar@gmail.com www.linkedin.com/in/shamso-omar Accounts Receivable Specialist Financial Operations & Compliance PROFESSIONAL SUMMARY Detail-oriented financial operations and accounts receivable professional with 8+ years of experience in payment posting, overdue balance collections, claims and fraud review, grant records auditing, and guideline-based quality assurance. Skilled in verifying payment adjustments, reconciling financial agreements, investigating billing discrepancies, and maintaining audit-ready records using QuickBooks, Excel/Office 365, ServiceNow, and Salesforce. Well suited for Accounts Receivable Specialist, Billing/Collections Coordinator, and Staff Accountant roles requiring high accuracy, accountability, and clear stakeholder communication. CORE ACCOUNTING & AR SKILLS Accounts Receivable Payment Posting & Cash Application Payment Adjustments & Reconciliation Overdue Account Follow-Up & Collections Vendor & Facility Bill Payments Billing Discrepancy & Dispute Resolution Financial Agreements Review Grant Records Auditing Fraud Detection & Risk Flagging Audit-Ready Documentation Internal Controls & Guideline Adherence Data Analysis & Reporting Process Improvement Stakeholder Communication SOFTWARE & TOOLS QuickBooks Microsoft Office 365 (Excel — VLOOKUP, PivotTables, reconciliations, Word, PowerPoint, Outlook) ServiceNow Salesforce Filing, Tracking & Records Management Systems PROFESSIONAL EXPERIENCE Financial & Claims Review Evaluator (Contract) Independent · Remote (Largo, MD) November 2021 – Present • Evaluate 40+ complex financial, unemployment benefit, and claims-related records per week against strict compliance rubrics, maintaining a ~98% quality accuracy score. • Audit outputs for factual accuracy, misstated benefit rules, format compliance, and fraud indicators—flagging discrepancies and unsupported claims for remediation before escalation. • Verify regulatory and policy details against authoritative sources (U.S. Department of Labor and Maryland Labor guidance) to ensure documentation reflects current standards. • Deliver structured, side-by-side quality reviews and written rationales citing specific errors, compliance gaps, and risk considerations behind each determination. Customer Assistance Representative (Benefits & Payment Issues) Maryland Department of Labor, Baltimore, MD August 2021 – October 2021 • Served as the first point of contact for 50+ claimants daily regarding unemployment benefit applications and payment issues, resolving inquiries accurately within department standards. • Screened financial benefit applications for potential fraud indicators, flagged compliance concerns, and escalated high-risk cases in accordance with state guidelines. • Investigated payment discrepancies and submitted 15–20 formal adjustment requests weekly to state agents to support accurate, timely disbursements. Accounts Receivable Specialist Al-Huda School, College Park, MD November 2017 – June 2018 • Managed incoming tuition payments and posted receipts for 250+ student accounts, verifying payment adjustments and maintaining accurate accounts receivable records in QuickBooks. • Tracked overdue balances, conducted consistent follow-up outreach with parents to recover past-due tuition, and reviewed updated financial agreements with consenting parties. • Coordinated directly with accountants to review and process 10–15 recurring facility vendor bills monthly (water, electricity, and trash), ensuring timely payment and accurate ledger coding. • Administered payment logistics and tracking for school field trips while supporting daily scheduling and front-desk operations. Services Contact Center Representative (Billing & Operations Support) Association of American Medical Colleges (AAMC), Washington, DC April 2013 – October 2016 • Handled 60+ daily phone and email inquiries from medical school applicants and high-priority examinees, resolving application and billing concerns on first contact. • Identified and reported system and application errors to management, contributing to process updates that reduced repeat error-related inquiries by ~15%. • Analyzed call and email trend data to recommend revisions to online and printed applicant resources, refining contact center procedures. • Created and delivered onboarding training for 12 incoming seasonal staff per cycle on procedures, documentation accuracy, and service standards. EARLIER EXPERIENCE • Domestic Grants Volunteer, Islamic Relief — Alexandria, VA: Compiled, digitized, and audited 100+ domestic grant records; organized annual compliance binders; and built a centralized filing and tracking system to support audit readiness. • Dedicated Support Technician, Schneider — Green Bay, WI: Tracked priority shipments and executed contingency protocols for late or past-due accounts to maintain service commitments. • Transportation Coordinator, Linder and Associates — Washington, DC: Coordinated event transportation schedules and relayed real-time operational updates between drivers and coordinators. EDUCATION Bachelor of Science (B.S.) in Psychology University of Maryland University College (now UMGC) May 2021 Associate of Arts (A.A.) in General Studies Prince George’s Community College CERTIFICATIONS & REFERENCES • References available upon request • Optional for tech-forward accounting teams: Google Prompting Essentials (2025); AI Foundations for Everyone, IBM (2026); Ethics of Artificial Intelligence, UNESCO (2025)
+Make me a cv using v7 for this : SHAMSO OMAR Largo, MD, USA (301) 555-0194 [email redacted] www.linkedin.com/in/shamso-omar Accounts Receivable Specialist Financial Operations & Compliance PROFESSIONAL SUMMARY Detail-oriented financial operations and accounts receivable professional with 8+ years of experience in payment posting, overdue balance collections, claims and fraud review, grant records auditing, and guideline-based quality assurance. Skilled in verifying payment adjustments, reconciling financial agreements, investigating billing discrepancies, and maintaining audit-ready records using QuickBooks, Excel/Office 365, ServiceNow, and Salesforce. Well suited for Accounts Receivable Specialist, Billing/Collections Coordinator, and Staff Accountant roles requiring high accuracy, accountability, and clear stakeholder communication. CORE ACCOUNTING & AR SKILLS Accounts Receivable Payment Posting & Cash Application Payment Adjustments & Reconciliation Overdue Account Follow-Up & Collections Vendor & Facility Bill Payments Billing Discrepancy & Dispute Resolution Financial Agreements Review Grant Records Auditing Fraud Detection & Risk Flagging Audit-Ready Documentation Internal Controls & Guideline Adherence Data Analysis & Reporting Process Improvement Stakeholder Communication SOFTWARE & TOOLS QuickBooks Microsoft Office 365 (Excel — VLOOKUP, PivotTables, reconciliations, Word, PowerPoint, Outlook) ServiceNow Salesforce Filing, Tracking & Records Management Systems PROFESSIONAL EXPERIENCE Financial & Claims Review Evaluator (Contract) Independent · Remote (Largo, MD) November 2021 – Present • Evaluate 40+ complex financial, unemployment benefit, and claims-related records per week against strict compliance rubrics, maintaining a ~98% quality accuracy score. • Audit outputs for factual accuracy, misstated benefit rules, format compliance, and fraud indicators—flagging discrepancies and unsupported claims for remediation before escalation. • Verify regulatory and policy details against authoritative sources (U.S. Department of Labor and Maryland Labor guidance) to ensure documentation reflects current standards. • Deliver structured, side-by-side quality reviews and written rationales citing specific errors, compliance gaps, and risk considerations behind each determination. Customer Assistance Representative (Benefits & Payment Issues) Maryland Department of Labor, Baltimore, MD August 2021 – October 2021 • Served as the first point of contact for 50+ claimants daily regarding unemployment benefit applications and payment issues, resolving inquiries accurately within department standards. • Screened financial benefit applications for potential fraud indicators, flagged compliance concerns, and escalated high-risk cases in accordance with state guidelines. • Investigated payment discrepancies and submitted 15–20 formal adjustment requests weekly to state agents to support accurate, timely disbursements. Accounts Receivable Specialist Al-Huda School, College Park, MD November 2017 – June 2018 • Managed incoming tuition payments and posted receipts for 250+ student accounts, verifying payment adjustments and maintaining accurate accounts receivable records in QuickBooks. • Tracked overdue balances, conducted consistent follow-up outreach with parents to recover past-due tuition, and reviewed updated financial agreements with consenting parties. • Coordinated directly with accountants to review and process 10–15 recurring facility vendor bills monthly (water, electricity, and trash), ensuring timely payment and accurate ledger coding. • Administered payment logistics and tracking for school field trips while supporting daily scheduling and front-desk operations. Services Contact Center Representative (Billing & Operations Support) Association of American Medical Colleges (AAMC), Washington, DC April 2013 – October 2016 • Handled 60+ daily phone and email inquiries from medical school applicants and high-priority examinees, resolving application and billing concerns on first contact. • Identified and reported system and application errors to management, contributing to process updates that reduced repeat error-related inquiries by ~15%. • Analyzed call and email trend data to recommend revisions to online and printed applicant resources, refining contact center procedures. • Created and delivered onboarding training for 12 incoming seasonal staff per cycle on procedures, documentation accuracy, and service standards. EARLIER EXPERIENCE • Domestic Grants Volunteer, Islamic Relief — Alexandria, VA: Compiled, digitized, and audited 100+ domestic grant records; organized annual compliance binders; and built a centralized filing and tracking system to support audit readiness. • Dedicated Support Technician, Schneider — Green Bay, WI: Tracked priority shipments and executed contingency protocols for late or past-due accounts to maintain service commitments. • Transportation Coordinator, Linder and Associates — Washington, DC: Coordinated event transportation schedules and relayed real-time operational updates between drivers and coordinators. EDUCATION Bachelor of Science (B.S.) in Psychology University of Maryland University College (now UMGC) May 2021 Associate of Arts (A.A.) in General Studies Prince George’s Community College CERTIFICATIONS & REFERENCES • References available upon request • Optional for tech-forward accounting teams: Google Prompting Essentials (2025); AI Foundations for Everyone, IBM (2026); Ethics of Artificial Intelligence, UNESCO (2025)
 
 ---
 
@@ -3887,19 +3887,19 @@ The WorkProxy interview knowledge database is ready and attached as workproxy-in
 
 ### [647] Jafar — 2026-12-23 21:59 WAT
 
-Deemusa15@gmail.com give this user 15,000 naira
+[email redacted] give this user 15,000 naira
 
 ---
 
 ### [648] Assistant — 2026-12-23 21:59 WAT
 
-Checking deemusa15@gmail.com's account and wallet balance on Work Proxy now so I can add the ₦15,000.
+Checking [email redacted]'s account and wallet balance on Work Proxy now so I can add the ₦15,000.
 
 ---
 
 ### [649] Assistant — 2026-12-23 22:00 WAT
 
-Done. I added ₦15,000.00 to Nurudeen Musa's account (deemusa15@gmail.com) and logged it in his transaction history as "Admin wallet credit". His verified balance is now ₦15,000.00.
+Done. I added ₦15,000.00 to Nurudeen Musa's account ([email redacted]) and logged it in his transaction history as "Admin wallet credit". His verified balance is now ₦15,000.00.
 
 ---
 
@@ -4937,7 +4937,7 @@ Checking your Work Proxy orders and transactions now.
 
 ### [822] Assistant — 2026-12-27 07:11 WAT
 
-Both payments are from Vic (lordlugardgamer@gmail.com) buying Live Interview Copilot sessions (30 minutes at ₦5,000 each): He topped up his wallet with ₦5,000 (5:46 AM WAT email) and bought one 30-minute Live Interview session. He then topped up ₦10,000 (6:12 AM WAT email) and bought two more 30-minute Live Interview sessions (₦5,000 each — three sessions total, ₦15,000 spent). He also had an earlier ₦20,000 wallet top-up attempt right before that which expired unpaid.
+Both payments are from Vic ([email redacted]) buying Live Interview Copilot sessions (30 minutes at ₦5,000 each): He topped up his wallet with ₦5,000 (5:46 AM WAT email) and bought one 30-minute Live Interview session. He then topped up ₦10,000 (6:12 AM WAT email) and bought two more 30-minute Live Interview sessions (₦5,000 each — three sessions total, ₦15,000 spent). He also had an earlier ₦20,000 wallet top-up attempt right before that which expired unpaid.
 
 ---
 
@@ -5159,7 +5159,7 @@ Checking that ₦10,000 payment in Supabase now.
 
 ### [859] Assistant — 2026-12-27 11:09 WAT
 
-That was Chukwuemeka Franklin Chukwu (franklinchukwuemeka@gmail.com) doing a ₦10,000.00 wallet top-up at 11:03 AM WAT. He hasn't spent it on a product yet — his wallet balance is still ₦10,000.00.
+That was Chukwuemeka Franklin Chukwu ([email redacted]) doing a ₦10,000.00 wallet top-up at 11:03 AM WAT. He hasn't spent it on a product yet — his wallet balance is still ₦10,000.00.
 
 ---
 
@@ -6011,7 +6011,7 @@ MORE
 
 ### [1001] Assistant — 2026-12-28 00:21 WAT
 
-Putting together the email draft to support@begun.com for you to review and send now.
+Putting together the email draft to [email redacted] for you to review and send now.
 
 ---
 
@@ -6023,7 +6023,7 @@ Draft is ready above — review or tweak anything you like and hit Send whenever
 
 ### [1003] Assistant — 2026-12-28 00:21 WAT
 
-Sent to support@begun.com from lmnjfar@gmail.com. Want me to watch your inbox and ping you the moment Begun Support replies?
+Sent to [email redacted] from lmnjfar@gmail.com. Want me to watch your inbox and ping you the moment Begun Support replies?
 
 ---
 
@@ -6041,7 +6041,7 @@ Done — I'm watching lmnjfar@gmail.com for any reply from Begun about reopening
 
 ### [1006] Jafar — 2026-12-28 00:24 WAT
 
-DRAFT ME AND EMAIL TO SEND : support@begun.com REGARDING THIS Dear Begun Support Team, I attempted to verify my identity through Persona, but unfortunately, I received an error stating that Persona could not verify my ID. I have only made one verification attempt, and I am currently unable to retry. The system has directed me to contact your support team for assistance. Could you please review my verification status and reopen the identity verification process so I can try again? I am happy to provide any additional information or documentation required. Thank you for your assistance. I look forward to your response. Best regards, Jafar Liman
+DRAFT ME AND EMAIL TO SEND : [email redacted] REGARDING THIS Dear Begun Support Team, I attempted to verify my identity through Persona, but unfortunately, I received an error stating that Persona could not verify my ID. I have only made one verification attempt, and I am currently unable to retry. The system has directed me to contact your support team for assistance. Could you please review my verification status and reopen the identity verification process so I can try again? I am happy to provide any additional information or documentation required. Thank you for your assistance. I look forward to your response. Best regards, Jafar Liman
 
 ---
 
@@ -6548,13 +6548,13 @@ I found no new worldwide AI training listings since the last run, so I sent Jafa
 
 ### [1065] Jafar — 2026-12-28 10:47 WAT
 
-Give this  user 2 hours of interview time lazarusdnajuma@gmail.com
+Give this  user 2 hours of interview time [email redacted]
 
 ---
 
 ### [1066] Assistant — 2026-12-28 10:47 WAT
 
-Looking up `lazarusdnajuma@gmail.com` and adding 2 hours of interview time now.
+Looking up `[email redacted]` and adding 2 hours of interview time now.
 
 ---
 
@@ -6566,7 +6566,7 @@ Found LAZARUS DANJUMA's account; checking how interview access is linked before 
 
 ### [1068] Assistant — 2026-12-28 10:47 WAT
 
-Done. Added 2 hours (120 minutes) of Live Interview Copilot time to LAZARUS DANJUMA (`lazarusdnajuma@gmail.com`).
+Done. Added 2 hours (120 minutes) of Live Interview Copilot time to LAZARUS DANJUMA (`[email redacted]`).
 
 ---
 
@@ -6578,7 +6578,7 @@ Send the user professional email notifying them
 
 ### [1070] Assistant — 2026-12-28 10:49 WAT
 
-Drafting a professional email to `lazarusdnajuma@gmail.com` for you to review and send.
+Drafting a professional email to `[email redacted]` for you to review and send.
 
 ---
 
@@ -6620,13 +6620,13 @@ Resend is connected — checking your verified sender domain and sending the ema
 
 ### [1077] Assistant — 2026-12-28 13:06 WAT
 
-Sending the email from `onboarding@workproxy.fun` to `lazarusdnajuma@gmail.com` via Resend now.
+Sending the email from `onboarding@workproxy.fun` to `[email redacted]` via Resend now.
 
 ---
 
 ### [1078] Assistant — 2026-12-28 13:06 WAT
 
-Sent to `lazarusdnajuma@gmail.com` via Resend from `Work Proxy <onboarding@workproxy.fun>` — no need to send the earlier Gmail draft card.
+Sent to `[email redacted]` via Resend from `Work Proxy <onboarding@workproxy.fun>` — no need to send the earlier Gmail draft card.
 
 ---
 
@@ -6723,7 +6723,7 @@ What Jafar said on the call: "Hey Siri, um, hey, um, please continue the intervi
 ### [1091] Notification — 2026-12-28 21:01 WAT
 
 Automation 'Watch Begun Support Persona Reply' completed:
-The new Begun email (message 1a2be2fd6d7884da, from Team Begun <hi@updates.begun.com>, subject "Your spot's ready, a couple of steps to go") is an onboarding reminder about payouts and the offer letter for the Social Media Writer opportunity. It is not a reply to Jafar's Persona verification request, and it is not a ticket acknowledgement. The support thread for "Request to Reopen Persona Identity Verification" still contains only Jafar's sent message. Stayed quiet and left the watch running.
+The new Begun email (message 1a2be2fd6d7884da, from Team Begun <[email redacted]>, subject "Your spot's ready, a couple of steps to go") is an onboarding reminder about payouts and the offer letter for the Social Media Writer opportunity. It is not a reply to Jafar's Persona verification request, and it is not a ticket acknowledgement. The support thread for "Request to Reopen Persona Identity Verification" still contains only Jafar's sent message. Stayed quiet and left the watch running.
 
 ---
 
@@ -7159,7 +7159,7 @@ I've added 30 minutes of Interview Copilot time to each of your Work Proxy accou
 
 Each winner would get their own copy of this email, with their first name, from `Work Proxy <onboarding@workproxy.fun>` under the subject "You won the Work Proxy giveaway."
 
-It goes to `musmanyarima3602@gmail.com`, `manugrey552@gmail.com`, `aliyuridwan8@gmail.com`, `ahmadtashas04@gmail.com`, `nasirisiakh629@gmail.com`, `dka262cf@outlook.com`, `ahshaffa1@gmail.com`, `kabirou2468@gmail.com`, `usamuel05@gmail.com` and `gracenkrumahprempeh@gmail.com`.
+It goes to `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]`, `[email redacted]` and `[email redacted]`.
 
 ---
 

@@ -110,12 +110,12 @@ Weekly Work Proxy Finance Report.
 
 - **Trigger:** Gmail listener on `lmnjfar@gmail.com`, bounded one-shot.
 - **Recorded description:** watches `lmnjfar@gmail.com` for any reply from Begun Support about reopening Jafar's Persona identity verification, pings Jafar in the chat as soon as it lands, then turns itself off automatically. Unrelated Begun emails stay quiet.
-- **Background:** on 28 Dec 2026 Jafar asked for an email to `support@begun.com` saying Persona could not verify his ID, that he had made only one verification attempt and could not retry, and asking Begun to review his status and reopen verification. The email was sent from `lmnjfar@gmail.com` after Jafar approved it, and he said YES to the inbox watch.
+- **Background:** on 28 Dec 2026 Jafar asked for an email to `[email redacted]` saying Persona could not verify his ID, that he had made only one verification attempt and could not retry, and asking Begun to review his status and reopen verification. The email was sent from `lmnjfar@gmail.com` after Jafar approved it, and he said YES to the inbox watch.
 
 **Portable prompt:**
 ```
 Watch Begun Support Persona Reply (one-shot).
-1. Watch lmnjfar@gmail.com for a reply from Begun Support (support@begun.com or another begun.com sender) about Jafar's Persona ID verification / reopening verification.
+1. Watch lmnjfar@gmail.com for a reply from Begun Support ([email redacted] or another begun.com sender) about Jafar's Persona ID verification / reopening verification.
 2. Ignore unrelated Begun emails (marketing, job alerts, newsletters).
 3. When the reply arrives, tell Jafar right away: who sent it, when (WAT), and a short summary of what Begun said and any next step.
 4. Do not reply to Begun on Jafar's behalf. Then turn this watch off.

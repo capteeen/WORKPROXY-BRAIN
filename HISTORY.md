@@ -79,7 +79,7 @@ Times are WAT (Africa/Lagos). The full message-by-message log is in `history/cha
 - X comment replies: Jafar asked to reply to comments on his posts from the week. 47 replies were drafted from 24 posts (skipping already-answered, spam and ~15 account-sharing comments). "Post all" → reply cards were loaded for Jafar to tap. A reply containing the direct `app.begun.com/refer/...` link was blocked by X, so it was redrafted with https://www.workproxy.fun/jobs. X hit a temporary ~3-minute rate limit after rapid replies. See `OPEN-WORK.md` for what remains.
 
 ## 28 December 2026 — Begun support, Mercor worldwide roles, handoff
-- ~00:22–00:26: email to `support@begun.com` drafted at Jafar's request about Persona failing to verify his ID and asking to reopen verification; sent from lmnjfar@gmail.com after approval. Jafar said YES to watching the inbox for Begun's reply → **Watch Begun Support Persona Reply** routine active.
+- ~00:22–00:26: email to `[email redacted]` drafted at Jafar's request about Persona failing to verify his ID and asking to reopen verification; sent from lmnjfar@gmail.com after approval. Jafar said YES to watching the inbox for Begun's reply → **Watch Begun Support Persona Reply** routine active.
 - Jafar asked for Mercor roles a Nigerian can apply for. 15 open roles checked, 4 region-restricted dropped, **11 live worldwide / no-location-restriction Mercor roles** sent (listed below).
 - Jafar: put fully remote, no-location-restriction roles in their own section at the top of `/jobs` (pages 1–3), for Mercor, Outlier and all other AI training platforms. He sent his Mercor referral link `https://t.mercor.com/lfGSE`. The `/jobs` worldwide-first upgrade was started with a coding agent, the daily job hunter was updated to prioritize worldwide roles with that link, and a worldwide job hunt across Outlier and other platforms was started.
 - Jafar asked for a GitHub repo with everything so he can switch to another assistant ("DOT") if credits run out, then clarified: "IT SHOULD BE EVERYTHING ABOUT THIS CHAT". He created the empty private repo https://github.com/capteeen/WORKPROXY-BRAIN.
@@ -122,7 +122,7 @@ All remote, paid weekly as an independent contractor via Stripe or Wise. Mercor 
 - The worldwide job hunt found 18 verified worldwide or Nigeria-open roles outside Mercor. Outlier had zero Nigeria-eligible listings among 21 open roles.
 - `/jobs` worldwide-first upgrade opened as **PR #45**. Preview was green. It was still unmerged on 1 Jan 2027, waiting for Jafar to say "push".
 - Weekly finance report for 21–27 Dec 2026: customer money in **₦30,100** from 4 wallet top-ups, nothing out, net **₦30,100**. ₦1,015,000 of manual admin wallet credits was excluded.
-- Jafar asked to give `lazarusdnajuma@gmail.com` 2 hours of interview time. 120 minutes were added. He then said "Send it using resend". The notice was sent from `Work Proxy <onboarding@workproxy.fun>`.
+- Jafar asked to give `[email redacted]` 2 hours of interview time. 120 minutes were added. He then said "Send it using resend". The notice was sent from `Work Proxy <onboarding@workproxy.fun>`.
 - Giveaway drafted: 10 people get 30 minutes of Interview Copilot credit and 2 CV creation credits. Entry: sign up on Work Proxy and comment the registration email.
 - 28 Dec campaign email: 50 sent, 0 failed, CV Maker promo `CV50`.
 - Jafar tested the Interview Copilot by voice, asking the assistant to act as an interviewer.
