@@ -1,4 +1,4 @@
-# ROUTINES — the 5 active routines
+# ROUTINES — active routines as of 1 January 2027
 
 All schedules are in **Africa/Lagos (WAT, UTC+1)**. Every routine delivers its result to Jafar in the Workproxy chat and is **draft-only**: nothing is posted, published, sent or scheduled without Jafar's yes.
 
@@ -120,3 +120,16 @@ Watch Begun Support Persona Reply (one-shot).
 3. When the reply arrives, tell Jafar right away: who sent it, when (WAT), and a short summary of what Begun said and any next step.
 4. Do not reply to Begun on Jafar's behalf. Then turn this watch off.
 ```
+
+---
+
+## 6. Weekly WORKPROXY-BRAIN Backup Sync
+
+- **Schedule:** every Friday, around 6:00 PM WAT (`0 18 * * 5`). Created 28 Dec 2026 after Jafar said "i want you to do this every week to keep the repo upadated".
+- **Status on 1 Jan 2027:** enabled. This run is the first scheduled sync.
+- **What it does:** checks for meaningful changes since the last backup, refreshes this secret-free bundle, and opens a pull request on https://github.com/capteeen/WORKPROXY-BRAIN. It never merges without Jafar's confirmation. If nothing meaningful changed, it stays quiet.
+
+## Begun support watch
+
+- **Watch Begun Support Persona Reply** was a bounded Gmail listener created 28 Dec 2026. It is no longer in the active routine list.
+- On 31 Dec 2026 Begun emailed that identity verification was rejected, the decision is final, and the account would be offboarded. The watch was stopped.

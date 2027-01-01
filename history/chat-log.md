@@ -1,4 +1,4 @@
-# Workproxy chat log (7–28 December 2026)
+# Workproxy chat log (7 December 2026 – 1 January 2027)
 Full record of the Workproxy assistant chat, in order. Times are WAT (Africa/Lagos). Secrets are redacted. Some messages are automated coding-agent or CI notifications that arrived in the chat.
 
 ---
@@ -6132,3 +6132,1423 @@ NOW CAN YOU MAKE ME A GITHUB REPO WITH EVERYTHING YOU SO JUST INCASE I EXSHUST Y
 ### [1021] Jafar — 2026-12-28 00:47 WAT
 
 IT SHOULD BE EVERYTHING ABOUT THIS CHAT
+
+---
+
+### [1022] Assistant — 2026-12-28 00:47 WAT
+
+Got it — I'm adding the full history of everything from this chat (all decisions, PRs, campaigns, marketing playbooks, verified job lists, and open/pending items) into the backup bundle too. Just drop your empty private GitHub repo URL whenever you're ready and I'll push it all in.
+
+---
+
+### [1023] Jafar — 2026-12-28 00:45 WAT
+
+https://github.com/capteeen/WORKPROXY-BRAIN
+
+---
+
+### [1024] Assistant — 2026-12-28 00:45 WAT
+
+Got `https://github.com/capteeen/WORKPROXY-BRAIN` — checking GitHub access to the new repo now so I can push the full handoff bundle as soon as packaging wraps up.
+
+---
+
+### [1025] Assistant — 2026-12-28 00:45 WAT
+
+Access to [WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN) is confirmed — pushing the full handoff bundle into it as soon as packaging finishes in a moment.
+
+---
+
+### [1026] Jafar — 2026-12-28 00:47 WAT
+
+NOW MAKE ME A TWEET FOR THIS : Generalist Expert (https://work.mercor.com/jobs/list_AAABoKORCF2dakrez4FCAo_G/generalist-expert), $40-$70/hr, remote with no country restriction, talent network with no specific credential required
+
+- Reviewer: AI Agent Evaluation (https://work.mercor.com/jobs/list_AAABoonmY9Iu88fqvWJPzIuv/reviewer-ai-agent-evaluation), $70/hr, remote with no country restriction, part-time up to 20 hrs/wk for small-business ops, marketing, bookkeeping, or customer service backgrounds
+- Small-Business Marketer: AI Agent Evaluation (https://work.mercor.com/jobs/list_AAABonL9ezkCCM1uBpVLPokb/small-business-marketer-ai-agent-evaluation), $80/hr, remote with no country restriction, part-time for email, SMS, social, and CRM marketing experience
+- Marketing Specialist Talent Network (https://work.mercor.com/jobs/list_AAABnJ0Inam2YWpSD1xI1ZX9/marketing-specialist-talent-network), $60-$80/hr, remote with no country restriction, digital marketing, research, or content strategy experience
+- Business Operations Expert (https://work.mercor.com/jobs/list_AAABoKOPRz9oSu7S565OZZ9P/business-operations-expert), $90-$120/hr, remote with no country restriction, talent network for running or analyzing a business function
+- Sales and Marketing Expert (https://work.mercor.com/jobs/list_AAABn4KNStkBMy2K25lN2ati/sales-and-marketing-expert), $60-$70/hr, remote with no country restriction, asks for 5+ years in sales, marketing, or RevOps at a Fortune 500 company
+- Accounting Expert (https://work.mercor.com/jobs/list_AAABoddartrKlmqr13pC7I-j/accounting-expert), $95/hr, US preferred but open worldwide, asks for 3+ years plus a degree and ACCA, CPA, CA, or equivalent
+- HR Expert (https://work.mercor.com/jobs/list_AAABodda2HesKOKwf2BBqavC/hr-expert), $95/hr, US preferred but open worldwide, asks for 3+ years of HR experience and a related degree, marked closing soon
+- Investment Banking Expert (https://work.mercor.com/jobs/list_AAABoddbQUy7LCQO6PFLPLqP/investment-banking-expert), $110/hr, US preferred but open worldwide, asks for 3+ years in investment banking and a related bachelor's degree
+- Law Expert (https://work.mercor.com/jobs/list_AAABodda7rBOuu8-efdMp5zh/law-expert), $120/hr, US preferred but open worldwide, asks for 3+ years of practice, a law degree, and bar admission or international equivalent
+- MLOps Engineer, LLM Performance (https://work.mercor.com/jobs/list_AAABoWUVTB6QpgVqdb5Nkon1/mlops-engineer-llm-performance-kernels-profiling-serving), $90-$120/hr, open worldwide, full-time 40 hrs/wk asking for 2+ years in ML systems, kernels, or model serving. IT SHOULD BE AN X ARTICLE WITH LIST OF JOBS YOU ACN APPLY BON MERCOR AS A NIGERIAN , PROMOTE ALL OUR SERVICES
+
+---
+
+### [1027] Assistant — 2026-12-28 00:47 WAT
+
+On it — generating an editorial cover banner in your style and drafting the Mercor Nigeria X Article with all 11 open roles, your Mercor referral link, and all Work Proxy services saved as a draft on your X account, along with a short publish caption.
+
+---
+
+### [1028] Assistant — 2026-12-28 00:47 WAT
+
+Here's the cover banner for your Mercor X Article — loading the full article and banner into your X Articles drafts on `@cryptcaapo` now (it'll take a couple of minutes and I'll leave it saved as a draft for you to review, never publishing automatically).
+
+---
+
+### [1029] Jafar — 2026-12-28 00:49 WAT
+
+NOT THE BANNER SHOULD HAVE MERCOR THEME AND STYLE PLESE
+
+---
+
+### [1030] Jafar — 2026-12-28 00:49 WAT
+
+WITH MERCO LOGO ON IT
+
+---
+
+### [1031] Assistant — 2026-12-28 00:49 WAT
+
+On it — grabbing the real Mercor logo and brand colors now to remake the banner in Mercor's style, and checking your saved X sign-in so I can get into `@cryptcaapo` and save the X Article draft.
+
+---
+
+### [1032] Assistant — 2026-12-28 00:49 WAT
+
+Got the official Mercor logo and brand palette — generating your Mercor-themed cover banner now.
+
+---
+
+### [1033] Assistant — 2026-12-28 00:49 WAT
+
+Here's the updated Mercor-themed cover banner with the official Mercor logo.
+
+My browser isn't signed in to `@cryptcaapo` on X right now, so fill in your X login below (or switch to signing in on screen) and I'll load the banner and full X Article straight into your drafts. Secret values like passwords are stored encrypted, filled into the page only when needed, and never seen by me.
+
+---
+
+### [1034] Assistant — 2026-12-28 00:51 WAT
+
+Using your saved x.com login now to sign into `@cryptcaapo` and save the Mercor X Article draft with the new Mercor banner — this will take a couple of minutes.
+
+Your 136-file backup bundle (full redacted chat log, skills, routines, rules, and workspace assets) is also pushing to [WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN) via [this agent](https://cursor.com/agents/bc-b072145f-3007-5014-a5bd-11b849efdb3f).
+
+---
+
+### [1035] Assistant — 2026-12-28 00:52 WAT
+
+X said the password entered for `@cryptcaapo` was incorrect — enter your current X password below (or switch to signing in on screen if you use Google or Apple login). Secret values like passwords are stored encrypted, filled only when needed, and never seen by me.
+
+---
+
+### [1036] Assistant — 2026-12-28 00:53 WAT
+
+Got your updated x.com login — signing into `@cryptcaapo` now to save the Mercor X Article draft with the new Mercor banner.
+
+---
+
+### [1037] Jafar — 2026-12-28 00:49 WAT
+
+WITH MERCO LOGO ON IT
+
+---
+
+### [1038] Assistant — 2026-12-28 00:49 WAT
+
+Your full backup is up in [PR #1 on WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN/pull/1) — all 136 secret-free files (+18,318 lines), including `README.md`, `CONTEXT.md`, `PRODUCTS-AND-LINKS.md`, `WRITING-RULES.md`, `ROUTINES.md`, `HISTORY.md`, `OPEN-WORK.md`, the full redacted 1,022-message chat log, your custom skills, 43 freight-dispatch transcripts, 30 TikTok voice transcripts, CV V7 prompts, X article drafts, and banner references. Merge it there or just say "merge" and I'll merge it into `main` for you.
+
+---
+
+### [1039] Jafar — 2026-12-28 00:54 WAT
+
+i want you to do this every week to keep the repo upadated
+
+---
+
+### [1040] Assistant — 2026-12-28 00:54 WAT
+
+Setting up a weekly routine now to keep `WORKPROXY-BRAIN` updated automatically every week.
+
+---
+
+### [1041] Assistant — 2026-12-28 00:54 WAT
+
+Done — I set up **Weekly WORKPROXY-BRAIN Backup Sync** to run every Friday around 6:00 PM WAT (within 30 minutes early or late; first run is Friday, 1 Jan 2027 around 6:22 PM WAT).
+
+Each week it will refresh your secret-free handoff bundle (context, rules, routines, skills, redacted chat log, and workspace assets), open a new PR on [capteeen/WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN), and send you the PR link and a short summary right here in this chat (or stay quiet if nothing changed).
+
+---
+
+### [1042] Jafar — 2026-12-28 00:55 WAT
+
+[In reply to t300s1372: "Your full backup is up in [PR #1 on WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN/pull/1) — all 136 secret-free files (+18,318 lines), including `README.md`, `CONTEXT.md`, `PRODUCTS-AND-LINKS.md`, `WRITING-RULES.md`, `ROUTINES.md`, `HISTORY.md`, `OPEN-WORK.md`, the full redacted 1,022-message chat log, your custom skills, 43 freight-dispatch transcripts, 30 TikTok voice transcripts, CV V7 prompts, X article drafts, and banner references. Merge it there or just say "merge" and I'll merge it into `main` for you."]
+merge
+
+---
+
+### [1043] Assistant — 2026-12-28 00:55 WAT
+
+Checking and merging PR #1 into `main` now.
+
+---
+
+### [1044] Assistant — 2026-12-28 00:55 WAT
+
+Merged [PR #1](https://github.com/capteeen/WORKPROXY-BRAIN/pull/1) into `main` on [capteeen/WORKPROXY-BRAIN](https://github.com/capteeen/WORKPROXY-BRAIN) — all 136 files are now live on `main`.
+
+Quick heads-up: GitHub shows that repo as **public** right now. All secrets were scrubbed, but it still has your full chat log and business notes, so I'd flip it to **Private** in [repo settings](https://github.com/capteeen/WORKPROXY-BRAIN/settings) (under Danger Zone → Change repository visibility).
+
+---
+
+### [1045] Assistant — 2026-12-28 00:56 WAT
+
+Your Mercor Nigeria X Article is saved as a draft on `@cryptcaapo` (not published yet): [Open Mercor X Article Draft](https://x.com/compose/articles/edit/2137336329675440128).
+
+It has the Mercor-themed cover banner with the official logo, all 11 verified roles ($40–$120/hr) with direct links, your Mercor referral link (`https://t.mercor.com/lfGSE`), and all six Work Proxy services.
+
+Here's a short publish caption if you want to drop it straight in when you hit Publish:
+
+11 remote AI roles on Mercor paying $40–$120/hr that Nigerians can apply for right now.
+
+Most people filter by Nigeria, see zero results, and close the tab without checking the worldwide roles.
+
+Full list, direct links, and how I prepare for the AI interviews inside.
+
+---
+
+### [1046] Jafar — 2026-12-28 00:58 WAT
+
+promote node maven too
+
+---
+
+### [1047] Assistant — 2026-12-28 00:58 WAT
+
+Adding NodeMaven with your affiliate link and discount codes to the Mercor X Article draft now.
+
+---
+
+### [1048] Assistant — 2026-12-28 00:59 WAT
+
+Added NodeMaven to your [Mercor X Article draft](https://x.com/compose/articles/edit/2137336329675440128) right below the Work Proxy tools (`https://go.nodemaven.com/CryptoCaptain` with `CAPTAIN35` for 35% off and `CAPTAINPLUS` for +35% extra traffic). It's saved at 740 words and still unpublished, ready whenever you want to review and hit Publish.
+
+---
+
+### [1049] Jafar — 2026-12-28 00:59 WAT
+
+give me caption for it
+
+---
+
+### [1050] Assistant — 2026-12-28 00:59 WAT
+
+11 remote AI jobs on Mercor paying $40–$120/hr that Nigerians can apply for right now.
+
+Most people filter by Nigeria, see zero listings, and close the tab without checking the worldwide roles.
+
+Full list, direct links, and the setup I use to apply inside.
+
+---
+
+### [1051] Assistant — 2026-12-28 01:05 WAT
+
+"{\"content\":\"Finished checking the other AI training platforms for live worldwide and Nigeria-open roles — found 18 verified roles outside Mercor (all checked live today). Outlier currently has zero Nigeria-eligible listings across all 21 open roles.\\n\\n**micro1** (all use your referral link; 46 more worldwide roles are also open on micro1)\\n- [AI Trainer (SWE)](https://jobs.micro1.ai/post/5f4dd97e-3976-4203-b1c7-9415a9305a98?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=ref
+
+---
+
+### [1052] Assistant — 2026-12-28 01:08 WAT
+
+The Work Proxy `/jobs` worldwide-first upgrade is ready in [PR #45 on workproxy](https://github.com/capteeen/workproxy/pull/45):
+
+- Adds a **Worldwide (No Location Restriction)** tab and badges in the cream theme, pinning worldwide roles at the very top by default ahead of region-restricted listings.
+- Wires your Mercor referral link (`https://t.mercor.com/lfGSE`) across job cards, detail pages, and the Platforms directory while keeping direct apply URLs.
+- Pre-loads all 11 verified Mercor worldwide roles.
+
+Say **"push"** whenever you want me to run the `sql/jobs_worldwide.sql` migration on Supabase, verify the Vercel check is green, and merge it live to `workproxy.fun` (I can also seed those 18 verified micro1, Begun, Alignerr, and Handshake worldwide roles right after).
+
+---
+
+### [1053] Assistant — 2026-12-28 01:09 WAT
+
+Vercel preview for [PR #45](https://github.com/capteeen/workproxy/pull/45) is green: [Preview `/jobs`](https://workproxy-git-cursor-worldwide-jobs-c831-capitano.vercel.app/jobs). Just say **"push"** when you want me to run the Supabase migration and merge it live.
+
+---
+
+### [1054] Assistant — 2026-12-28 08:14 WAT
+
+Work Proxy brought in **₦30,100** from customers in the week of 21–27 Dec 2026, and nothing went out, so net cash flow was **₦30,100**.
+
+That came from 4 completed wallet top-ups:
+- Mohammed Adaba topped up ₦5,100.
+- Vic topped up ₦5,000 and ₦10,000.
+- Chukwuemeka Franklin Chukwu topped up ₦10,000.
+
+I left out ₦1,015,000 in manual admin wallet credits (₦1,000,000 to you and ₦15,000 to Nurudeen musa), because that wasn't customer money. An earlier snapshot saved at 5:00 AM WAT today counted those credits as cash, which is why it showed ₦1,045,100.
+
+Customers spent ₦25,000 from their wallets across 5 purchases:
+- Live Interview Copilot had 4 purchases for ₦20,000. Vic bought 3 for ₦15,000, and Chukwuemeka bought 1 for ₦5,000.
+- CV tailoring had 1 purchase for ₦5,000, by Mohammed Adaba.
+- Nobody bought the AI Training Master Class, The Dispatch Bible, the Dispatch Toolkit, digital downloads, proxies, or virtual numbers.
+
+I didn't count your own admin purchases, which came to ₦125,000 across 9 orders paid from your credited wallet. I also didn't count expired top-ups or checkouts, or one ₦6,000 virtual-number order from Mohammad Amin on 24 Dec that's still on hold.
+
+One thing to watch: the site's finance code doesn't recognise these admin credits as admin credits. Because of that, a dashboard refresh or next Monday's 5:00 AM WAT report could put the inflated ₦1,045,100 figure back for this week. I can fix that code if you want.
+
+Supabase also still flags that row-level security is off on the `QueuedEmail` table, so anyone using the public site key can read or change its rows. I haven't changed it. Turning it on needs access rules added at the same time, or the site's email queue would be blocked.
+
+---
+
+### [1055] Assistant — 2026-12-28 08:21 WAT
+
+Today's social scout found that the topic getting attention is which AI platforms still pay Nigerians. The top post was [@BagChaserXJ's list of platforms that still pay Nigerians](https://x.com/BagChaserXJ/status/2136851896337829918), with 3.8K views and 105 bookmarks. Nobody in those posts is showing proof, so a real payout screenshot next to the list would stand out.
+
+Other topics from the last 48 hours:
+- People are getting mixed messages about Outlier. [@Goddie_Ke's post](https://x.com/Goddie_Ke/status/2136932402836783545) (23K views) says Nigerians are turning to Outlier, but [TheRadar reports](https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left) that Outlier's country list leaves Nigeria out.
+- [A list of 34 companies hiring AI trainers](https://x.com/remotemondays/status/2136830488316674557) got 203 bookmarks, but it's a US list. A Nigeria version marking which ones accept Nigerians would fill that gap.
+- People are complaining that projects on Mercor, Handshake and Begun end without warning, like in [this post](https://x.com/Big_Abdvl/status/2137269973408186397).
+- [Truck News listed 20 numbers about trucking in 2026](https://www.trucknews.com/transportation/20-numbers-that-tell-the-story-of-trucking-in-2026/1003226557/), which could feed Dispatch Bible content.
+
+The drafts below haven't been posted. The platform list comes from those outside posts, not from our own checks, so confirm it matches what you see before posting. Attach your own Mercor or Begun payout screenshot if you have one.
+
+---
+
+### [1056] Assistant — 2026-12-28 08:21 WAT
+
+**X post** (attach your real Mercor or Begun screenshot):
+I checked again which AI training platforms still take Nigerians this week. Mercor, micro1, Begun and RWS TrainAI are open. Outlier leaves Nigeria off its country list, and Mindrift isn't taking new Nigerian sign-ups.
+
+Most rejections I see now come from applying with one generic CV to every domain.
+
+**X reply under it:**
+Outlier's country list story: https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left
+I tailor my CV for each domain with this: https://www.workproxy.fun
+
+---
+
+### [1057] Assistant — 2026-12-28 08:21 WAT
+
+**TikTok script:**
+I keep seeing people tell Nigerians to go and register on Outlier, and I went and checked Outlier's own country list and Nigeria is not even on it. So if you've been trying and it's not working, it's not you.
+
+Now, for those of you that are just starting AI training work, this is where I'd look right now. Mercor has Nigeria on its payment list. Begun, the one that used to be Ethos, is open to Nigerians too. micro1 and RWS TrainAI are still open. Mindrift is not taking new sign-ups from Nigeria, old accounts still work but new ones, no.
+
+And I know someone is going to say, just use VPN. Don't do it. You can do the whole work and then the money doesn't come, and that one pain pass everything.
+
+The other thing I noticed is people sign up and then nothing happens. No project, no offer, just waiting. Most times it's the CV. You're using one generic CV for medical, for finance, for coding, everything. Pick the domain you actually know, make your CV about that one thing, and make sure your LinkedIn and your profile on the platform are saying the same thing. If your LinkedIn is saying one story and your CV is saying another one, it doesn't look good.
+
+Will you get a project next week? I don't know, I can't promise you that. These platforms open and close and they change their rules anyhow. But at least you'll be applying where you can actually get paid, so yeah.
+
+If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+---
+
+### [1058] Assistant — 2026-12-28 08:21 WAT
+
+**Telegram:**
+Quick update on AI training platforms for Nigerians.
+
+Still open: Mercor (Nigeria is on its payment list), micro1, Begun (formerly Ethos), RWS TrainAI, Turing (if you code).
+
+Closed or restricted: Outlier (Nigeria isn't on its country list), Mindrift (no new Nigerian sign-ups), AfterQuery (can't pay Nigerian banks).
+
+Don't use a VPN to force your way in. You can finish the work and not get paid.
+
+Most people who sign up and hear nothing are using one generic CV for every domain. Make one CV per domain you actually know.
+
+Outlier country list story: https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left
+CV Maker and AI Training Master Class: https://www.workproxy.fun
+
+---
+
+### [1059] Assistant — 2026-12-28 08:21 WAT
+
+Work Proxy brought in **₦30,100** from customers in the week of 21–27 Dec 2026, and nothing went out, so net cash flow was **₦30,100**.
+
+That came from 4 completed wallet top-ups:
+- Mohammed Adaba topped up ₦5,100.
+- Vic topped up ₦5,000 and ₦10,000.
+- Chukwuemeka Franklin Chukwu topped up ₦10,000.
+
+I left out ₦1,015,000 in manual admin wallet credits (₦1,000,000 to you and ₦15,000 to Nurudeen musa), because that wasn't customer money. An earlier snapshot saved at 5:00 AM WAT today counted those credits as cash, which is why it showed ₦1,045,100.
+
+Customers spent ₦25,000 from their wallets across 5 purchases:
+- Live Interview Copilot had 4 purchases for ₦20,000. Vic bought 3 for ₦15,000, and Chukwuemeka bought 1 for ₦5,000.
+- CV tailoring had 1 purchase for ₦5,000, by Mohammed Adaba.
+- Nobody bought the AI Training Master Class, The Dispatch Bible, the Dispatch Toolkit, digital downloads, proxies, or virtual numbers.
+
+I didn't count your own admin purchases, which came to ₦125,000 across 9 orders paid from your credited wallet. I also didn't count expired top-ups or checkouts, or one ₦6,000 virtual-number order from Mohammad Amin on 24 Dec that's still on hold.
+
+One thing to watch: the site's finance code doesn't recognise these admin credits as admin credits. Because of that, a dashboard refresh or next Monday's 5:00 AM WAT report could put the inflated ₦1,045,100 figure back for this week. I can fix that code if you want.
+
+Supabase also still flags that row-level security is off on the `QueuedEmail` table, so anyone using the public site key can read or change its rows. I haven't changed it. Turning it on needs access rules added at the same time, or the site's email queue would be blocked.
+
+---
+
+### [1060] Assistant — 2026-12-28 08:21 WAT
+
+Today's social scout found that the topic getting attention is which AI platforms still pay Nigerians. The top post was [@BagChaserXJ's list of platforms that still pay Nigerians](https://x.com/BagChaserXJ/status/2136851896337829918), with 3.8K views and 105 bookmarks. Nobody in those posts is showing proof, so a real payout screenshot next to the list would stand out.
+
+Other topics from the last 48 hours:
+- People are getting mixed messages about Outlier. [@Goddie_Ke's post](https://x.com/Goddie_Ke/status/2136932402836783545) (23K views) says Nigerians are turning to Outlier, but [TheRadar reports](https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left) that Outlier's country list leaves Nigeria out.
+- [A list of 34 companies hiring AI trainers](https://x.com/remotemondays/status/2136830488316674557) got 203 bookmarks, but it's a US list. A Nigeria version marking which ones accept Nigerians would fill that gap.
+- People are complaining that projects on Mercor, Handshake and Begun end without warning, like in [this post](https://x.com/Big_Abdvl/status/2137269973408186397).
+- [Truck News listed 20 numbers about trucking in 2026](https://www.trucknews.com/transportation/20-numbers-that-tell-the-story-of-trucking-in-2026/1003226557/), which could feed Dispatch Bible content.
+
+The drafts below haven't been posted. The platform list comes from those outside posts, not from our own checks, so confirm it matches what you see before posting. Attach your own Mercor or Begun payout screenshot if you have one.
+
+---
+
+### [1061] Assistant — 2026-12-28 08:21 WAT
+
+**X post** (attach your real Mercor or Begun screenshot):
+I checked again which AI training platforms still take Nigerians this week. Mercor, micro1, Begun and RWS TrainAI are open. Outlier leaves Nigeria off its country list, and Mindrift isn't taking new Nigerian sign-ups.
+
+Most rejections I see now come from applying with one generic CV to every domain.
+
+**X reply under it:**
+Outlier's country list story: https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left
+I tailor my CV for each domain with this: https://www.workproxy.fun
+
+---
+
+### [1062] Assistant — 2026-12-28 08:21 WAT
+
+**TikTok script:**
+I keep seeing people tell Nigerians to go and register on Outlier, and I went and checked Outlier's own country list and Nigeria is not even on it. So if you've been trying and it's not working, it's not you.
+
+Now, for those of you that are just starting AI training work, this is where I'd look right now. Mercor has Nigeria on its payment list. Begun, the one that used to be Ethos, is open to Nigerians too. micro1 and RWS TrainAI are still open. Mindrift is not taking new sign-ups from Nigeria, old accounts still work but new ones, no.
+
+And I know someone is going to say, just use VPN. Don't do it. You can do the whole work and then the money doesn't come, and that one pain pass everything.
+
+The other thing I noticed is people sign up and then nothing happens. No project, no offer, just waiting. Most times it's the CV. You're using one generic CV for medical, for finance, for coding, everything. Pick the domain you actually know, make your CV about that one thing, and make sure your LinkedIn and your profile on the platform are saying the same thing. If your LinkedIn is saying one story and your CV is saying another one, it doesn't look good.
+
+Will you get a project next week? I don't know, I can't promise you that. These platforms open and close and they change their rules anyhow. But at least you'll be applying where you can actually get paid, so yeah.
+
+If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+---
+
+### [1063] Assistant — 2026-12-28 08:21 WAT
+
+**Telegram:**
+Quick update on AI training platforms for Nigerians.
+
+Still open: Mercor (Nigeria is on its payment list), micro1, Begun (formerly Ethos), RWS TrainAI, Turing (if you code).
+
+Closed or restricted: Outlier (Nigeria isn't on its country list), Mindrift (no new Nigerian sign-ups), AfterQuery (can't pay Nigerian banks).
+
+Don't use a VPN to force your way in. You can finish the work and not get paid.
+
+Most people who sign up and hear nothing are using one generic CV for every domain. Make one CV per domain you actually know.
+
+Outlier country list story: https://theradar.ng/tech/outliers-country-list-omits-nigeria-and-mindrift-bars-new-nigerian-sign-ups-what-ai-work-is-left
+CV Maker and AI Training Master Class: https://www.workproxy.fun
+
+---
+
+### [1064] Notification — 2026-12-28 08:21 WAT
+
+Automation 'Daily AI Training Jobs Scraper & Tweet Drafts' completed:
+I found no new worldwide AI training listings since the last run, so I sent Jafar nothing and inserted nothing. I checked micro1 (333 live roles through the referral API) and Mercor (365 live listings on the explore page) against the Work Proxy JobListing table, which has 1,166 rows. The newest micro1 posts are reposts of Transactional Attorney and General Counsel, and both are already in the database. The 44 micro1 and 16 Mercor listings that aren't in the database are older roles that earlier runs left out on purpose: full-time staff jobs, recruiter roles, or US-only roles. Nothing new appeared on Begun, Handshake, Alignerr or Outlier either. The night before, Outlier had no roles open to Nigeria, and Mercor's 11 worldwide roles plus 18 others were already sent to Jafar in chat. The JobListing.isWorldwide column from PR #45 hasn't been added yet, so new worldwide rows get the location "Worldwide / No Location Restriction". I saved this run as the routine's script and stored a baseline of the job IDs live today. Later runs will add new micro1 and Mercor listings, judge whether each is open worldwide, and print only the new worldwide ones for drafting. The script doesn't cover Begun, Handshake, Alignerr or Outlier yet.
+
+---
+
+### [1065] Jafar — 2026-12-28 10:47 WAT
+
+Give this  user 2 hours of interview time lazarusdnajuma@gmail.com
+
+---
+
+### [1066] Assistant — 2026-12-28 10:47 WAT
+
+Looking up `lazarusdnajuma@gmail.com` and adding 2 hours of interview time now.
+
+---
+
+### [1067] Assistant — 2026-12-28 10:47 WAT
+
+Found LAZARUS DANJUMA's account; checking how interview access is linked before crediting the 2 hours.
+
+---
+
+### [1068] Assistant — 2026-12-28 10:47 WAT
+
+Done. Added 2 hours (120 minutes) of Live Interview Copilot time to LAZARUS DANJUMA (`lazarusdnajuma@gmail.com`).
+
+---
+
+### [1069] Jafar — 2026-12-28 10:49 WAT
+
+Send the user professional email notifying them
+
+---
+
+### [1070] Assistant — 2026-12-28 10:49 WAT
+
+Drafting a professional email to `lazarusdnajuma@gmail.com` for you to review and send.
+
+---
+
+### [1071] Assistant — 2026-12-28 10:49 WAT
+
+Draft is ready above from `lmnjfar@gmail.com` — edit if you want and hit Send.
+
+---
+
+### [1072] Jafar — 2026-12-28 13:04 WAT
+
+Send it using resend
+
+---
+
+### [1073] Assistant — 2026-12-28 13:04 WAT
+
+Checking Resend now so I can send the email from Work Proxy.
+
+---
+
+### [1074] Assistant — 2026-12-28 13:04 WAT
+
+Connect Resend above and I'll send the email right away.
+
+---
+
+### [1075] Notification — 2026-12-28 13:06 WAT
+
+Resend was connected and its tools became available.
+
+---
+
+### [1076] Assistant — 2026-12-28 13:06 WAT
+
+Resend is connected — checking your verified sender domain and sending the email to Lazarus now.
+
+---
+
+### [1077] Assistant — 2026-12-28 13:06 WAT
+
+Sending the email from `onboarding@workproxy.fun` to `lazarusdnajuma@gmail.com` via Resend now.
+
+---
+
+### [1078] Assistant — 2026-12-28 13:06 WAT
+
+Sent to `lazarusdnajuma@gmail.com` via Resend from `Work Proxy <onboarding@workproxy.fun>` — no need to send the earlier Gmail draft card.
+
+---
+
+### [1079] Jafar — 2026-12-28 13:11 WAT
+
+Make me a tweet , we are giving away 30 mins interview credits to 10 people 
+
+Signups to work proxy 
+
+Comment the email you used to register .. then make me a banner for it use our logo repost the tweet like
+
+---
+
+### [1080] Assistant — 2026-12-28 13:11 WAT
+
+Writing the giveaway tweet and pulling your Work Proxy logo to make the banner now.
+
+---
+
+### [1081] Jafar — 2026-12-28 13:11 WAT
+
+and 2 cv creation credits
+
+---
+
+### [1082] Assistant — 2026-12-28 13:11 WAT
+
+Got it — adding the 2 CV credits to both the tweet and the banner now.
+
+---
+
+### [1083] Assistant — 2026-12-28 13:11 WAT
+
+**Main tweet:**
+We're giving 10 people 30 minutes of Live Interview Copilot credits + 2 CV creation credits on Work Proxy.
+
+How to enter:
+1. Like and repost this
+2. Sign up on Work Proxy (link below)
+3. Comment the email you used to register
+
+Picking 10 people from the replies.
+
+**Reply under it:**
+Sign up here: https://www.workproxy.fun
+
+---
+
+### [1084] Jafar — 2026-12-28 18:51 WAT
+
+Did you send today’s email campaign
+
+---
+
+### [1085] Assistant — 2026-12-28 18:51 WAT
+
+Checking today's email campaign logs now.
+
+---
+
+### [1086] Assistant — 2026-12-28 18:51 WAT
+
+Yes — today's campaign went out at 9:00 AM WAT with 50 emails sent and 0 failed (25 to new unpaid users and 25 to older unpaid users). It was the CV Maker promo (`CV50`, subject "4 tailored Word + PDF CVs for ₦2,500 instead of ₦5,000").
+
+---
+
+### [1087] Jafar (voice) — 2026-12-28 19:16 WAT
+
+Voice call notes: Start.
+What Jafar said on the call: "Hey, so I am testing a feature on the interview, work proxy interview. So I want you to act as an interviewer for me. You understand? Just act as an interviewer, then I'm, I'm going to test the feature. Let me know if you're ready."
+
+---
+
+### [1088] Assistant — 2026-12-28 19:16 WAT
+
+Got your call — I'm ready to act as your interviewer whenever you call back to test Work Proxy's interview feature. Just let me know what role you want me to interview you for.
+
+---
+
+### [1089] Jafar (voice) — 2026-12-28 19:40 WAT
+
+Voice call notes: Hey emoji.
+What Jafar said on the call: "Hey, um, continue the interview from where you stopped.", "Yeah, um, so I'm a content creator and I", "The next question, please."
+
+---
+
+### [1090] Jafar (voice) — 2026-12-28 21:01 WAT
+
+Voice call notes: Continue.
+What Jafar said on the call: "Hey Siri, um, hey, um, please continue the interview.", "Stop.", "No, just"
+
+---
+
+### [1091] Notification — 2026-12-28 21:01 WAT
+
+Automation 'Watch Begun Support Persona Reply' completed:
+The new Begun email (message 1a2be2fd6d7884da, from Team Begun <hi@updates.begun.com>, subject "Your spot's ready, a couple of steps to go") is an onboarding reminder about payouts and the offer letter for the Social Media Writer opportunity. It is not a reply to Jafar's Persona verification request, and it is not a ticket acknowledgement. The support thread for "Request to Reopen Persona Identity Verification" still contains only Jafar's sent message. Stayed quiet and left the watch running.
+
+---
+
+### [1092] Jafar (voice) — 2026-12-28 22:05 WAT
+
+Voice call notes: Yeah. Let's start afresh.
+
+---
+
+### [1093] Jafar (voice) — 2026-12-29 01:46 WAT
+
+A voice call ended.
+
+---
+
+### [1094] Jafar (voice) — 2026-12-29 01:52 WAT
+
+Voice call notes: Yeah, I do have an, I, I do have a structured approach.
+What Jafar said on the call: "Yeah, I am ready to start the content creation walkthrough.", "I usually draw my ideas from various sources. I keep an eye on industry trends, customer feedback, and competitor activities. Been joining sessions also with the team. Once I have a list of potential topics, I prioritize them based on relevance to our audience and alignment with our marketing goals.", "I start by developing a detailed outline for", "Those, the chosen topics. This helps me, um, pinpoint the key messages and structure the content effectively. Then I set clear guidelines for drafting and revision, ensuring everyone involved is on the same page. After that, I coordinate with relevant teams like design for visual or SEO for optimization to create cohesive piece. Finally, I review the content before publishing to make sure it aligns with our goals and is ready for our audience."
+
+---
+
+### [1095] Jafar (voice) — 2026-12-29 01:57 WAT
+
+Voice call notes: One time I published an example that was meant to drive traffic to our website, but the engagement was much lower than we anticipated. I realized the headline didn't reflect the content accurately, which was the major factor. So I collaborated with my team to revamp the headline and added more visual to enhance its appeals. After relaunching it, we saw a significant boost in both click and also shares. This taught me how crucial it is for the headline and visual to align with the content to attract audience better.
+What Jafar said on the call: "So, um.", "I want you to, to test, um, my interview. Rate it, see how perfect it seems, and also detect if I sound like I'm copying it from somewhere or I'm reading it from somewhere. Like, you should rate it. So, now let's start with the interview.", "I've been in creating content in the create, content creation space for several years now. Started with my first role as a digital marketer at an agency where I focus on crafting blog posts and social media content. Um, over time, I took on more responsibilities including developing comprehensive content strategies and leading projects. I love blending creativity with data to produce content that not only engages but also drives results. Most recently, I've been working in-house for tech companies where I collaborate across teams to ensure our messaging is consistent and impactful.", "Can you come back again?"
+
+---
+
+### [1096] Assistant — 2026-12-29 01:57 WAT
+
+I'd rate your mock interview about **7 out of 10**. The content is solid, but the delivery sounds partly read or rehearsed.
+
+**What worked:** your answers had a clear structure. You described a real process (finding ideas, choosing topics, outlining, working with design and SEO, then reviewing). Your example about the headline that didn't match the post is a good story with a problem, an action and a lesson.
+
+**What sounds read:** phrases like "blending creativity with data to produce content that not only engages but also drives results", "ensure our messaging is consistent and impactful" and "create a cohesive piece" sound like AI or template wording. The answers were also very smooth with no natural pauses, while your own words around them had lots of "um"s and restarts. An interviewer will notice that switch.
+
+**How to fix it:**
+- Name real things: the company, the platform, and the content type.
+- Give real numbers. Instead of "a significant boost", say something like "clicks went from about 200 to 900."
+- Know the points of each answer, not the exact sentences, and say them in your own words.
+- Keep each answer to about 45–60 seconds.
+
+Call me again whenever you want another round and I'll keep rating you.
+
+---
+
+### [1097] Jafar — 2026-12-29 02:43 WAT
+
+I just had an interview now, check if you can fetch the transcript.
+
+---
+
+### [1098] Assistant — 2026-12-29 02:43 WAT
+
+Checking your meetings and Work Proxy's interview records for it now.
+
+---
+
+### [1099] Assistant — 2026-12-29 02:43 WAT
+
+I couldn't find a transcript of the interview anywhere I can reach. From your email, it looks like your micro1 AI interview finished at 2:37 AM WAT. Congrats on getting through it.
+
+micro1 only sent the "AI interview is complete" email with a link to finish your profile. Work Proxy's Interview Copilot saves your setup but not what was said, and I wasn't in the call.
+
+You signed up for Circleback yesterday, but I don't have it connected and there's no Circleback email with notes from tonight. If it recorded the interview, its notes should be in your Circleback account. You could also check your micro1 dashboard, though they usually don't show the transcript to candidates. If you get the text from either one, paste it here and I'll review your answers.
+
+Don't forget to complete your micro1 profile from that email. They say they can't match you to roles until it's done.
+
+---
+
+### [1100] Jafar — 2026-12-29 02:44 WAT
+
+I mean, the interview, I used WordPress equal pilot.
+
+---
+
+### [1101] Assistant — 2026-12-29 02:44 WAT
+
+Got it, you used the Work Proxy Interview Copilot. Checking whether it saves the conversation anywhere.
+
+---
+
+### [1102] Assistant — 2026-12-29 02:44 WAT
+
+I can't get the transcript, because the Work Proxy Interview Copilot doesn't save the conversation anywhere. On the site, it only stores your interview setup (the role context and language you picked, last updated at 2:09 AM WAT) and how much time you have left. The questions and answers it hears aren't kept.
+
+If the Copilot tab is still open on your computer, the conversation may still be on screen. You can copy it from there and paste it here for me to review.
+
+I can also add a feature that saves every Copilot session with its questions and answers. You'd be able to download it after each interview, and I'd be able to read it for you. Want me to add that to the site?
+
+---
+
+### [1103] Assistant — 2026-12-29 08:23 WAT
+
+People are still talking about AI training projects ending without warning, which makes it today's best topic. Drafts are below, and nothing has been posted.
+
+- **"Project has concluded" emails.** [@Big_Abdvl's post](https://x.com/Big_Abdvl/status/2137269973408186397) has about 5.9K views and 27 bookmarks. [Mercor confirmed](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/) that some customers paused projects after a security incident. A reply from @BrunoH__10 about running Handshake AI, AfterQuery and micro1 together gave people a simple rule to copy. You could show real screenshots of how you use several platforms at once.
+- **Best AI training platforms of 2026.** [@lastanalyst](https://x.com/lastanalyst/status/2137549695358550314) picked Mercor for the most projects, DataAnnotation as the most stable, and Begun as the breakout. You could share your own ranking from the platforms you've worked on.
+- **High-paying AI roles.** [@konig0000 posted 100 openings](https://x.com/konig0000/status/2137094371522527736) at $60–$120/hr, which you could tie to tailored CVs.
+- **Dry van spot rates.** [Rates hit a record over Christmas week](https://www.thetrucker.com/trucking-news/business/truckstop-ftr-dry-van-spot-rates-jump-to-a-record-as-expected), which could work for Dispatch Bible content.
+- **Last push to apply before January.** [@OlatunjiAyokan2's post](https://x.com/OlatunjiAyokan2/status/2137435552555151728) about applying on Mercor has about 4.6K views. [Humans Wanted](https://humanswanted.io/ai-work-index) counts 11,839 open AI training projects, with median pay of $50/hr.
+
+Your Mercor post about 11 remote AI jobs got about 3.1K views over the last two days. I couldn't get YouTube subtitles today because YouTube limited requests.
+
+---
+
+### [1104] Assistant — 2026-12-29 08:23 WAT
+
+**X post** (attach a real screenshot of your platform dashboards):
+I stopped building my month around one AI training project.
+
+The "project has concluded" email always lands when you least expect it, so I keep more than one platform active at the same time. Screenshot below shows how I set it up.
+
+**Reply under it:**
+Everything I use to get into these platforms is here https://www.workproxy.fun
+
+**TikTok script:**
+So if you are doing AI training work on Mercor or Outlier or any of these platforms you already know that email that says the project has concluded, and the thing is it can come any day without warning, even Mercor confirmed some projects were paused this December after a security issue. So what I do is I don't depend on one project, I keep more than one platform running at the same time so when one pauses the others are still paying. Make sure your profile and CV are ready on each one before the pause comes, not after. If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+**Telegram:**
+```
+If you do AI training work, don't build your whole month on one project.
+
+Mercor confirmed this December that some customers paused projects after a security incident: https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+
+Keep more than one platform active so a pause doesn't stop your income. Get your CV ready for each one here: https://www.workproxy.fun
+```
+
+---
+
+### [1105] Assistant — 2026-12-29 08:23 WAT
+
+Got it, you used the Work Proxy Interview Copilot. Checking whether it saves the conversation anywhere.
+
+---
+
+### [1106] Assistant — 2026-12-29 08:23 WAT
+
+I can't get the transcript, because the Work Proxy Interview Copilot doesn't save the conversation anywhere. On the site, it only stores your interview setup (the role context and language you picked, last updated at 2:09 AM WAT) and how much time you have left. The questions and answers it hears aren't kept.
+
+If the Copilot tab is still open on your computer, the conversation may still be on screen. You can copy it from there and paste it here for me to review.
+
+I can also add a feature that saves every Copilot session with its questions and answers. You'd be able to download it after each interview, and I'd be able to read it for you. Want me to add that to the site?
+
+---
+
+### [1107] Assistant — 2026-12-29 08:23 WAT
+
+People are still talking about AI training projects ending without warning, which makes it today's best topic. Drafts are below, and nothing has been posted.
+
+- **"Project has concluded" emails.** [@Big_Abdvl's post](https://x.com/Big_Abdvl/status/2137269973408186397) has about 5.9K views and 27 bookmarks. [Mercor confirmed](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/) that some customers paused projects after a security incident. A reply from @BrunoH__10 about running Handshake AI, AfterQuery and micro1 together gave people a simple rule to copy. You could show real screenshots of how you use several platforms at once.
+- **Best AI training platforms of 2026.** [@lastanalyst](https://x.com/lastanalyst/status/2137549695358550314) picked Mercor for the most projects, DataAnnotation as the most stable, and Begun as the breakout. You could share your own ranking from the platforms you've worked on.
+- **High-paying AI roles.** [@konig0000 posted 100 openings](https://x.com/konig0000/status/2137094371522527736) at $60–$120/hr, which you could tie to tailored CVs.
+- **Dry van spot rates.** [Rates hit a record over Christmas week](https://www.thetrucker.com/trucking-news/business/truckstop-ftr-dry-van-spot-rates-jump-to-a-record-as-expected), which could work for Dispatch Bible content.
+- **Last push to apply before January.** [@OlatunjiAyokan2's post](https://x.com/OlatunjiAyokan2/status/2137435552555151728) about applying on Mercor has about 4.6K views. [Humans Wanted](https://humanswanted.io/ai-work-index) counts 11,839 open AI training projects, with median pay of $50/hr.
+
+Your Mercor post about 11 remote AI jobs got about 3.1K views over the last two days. I couldn't get YouTube subtitles today because YouTube limited requests.
+
+---
+
+### [1108] Assistant — 2026-12-29 08:23 WAT
+
+**X post** (attach a real screenshot of your platform dashboards):
+I stopped building my month around one AI training project.
+
+The "project has concluded" email always lands when you least expect it, so I keep more than one platform active at the same time. Screenshot below shows how I set it up.
+
+**Reply under it:**
+Everything I use to get into these platforms is here https://www.workproxy.fun
+
+**TikTok script:**
+So if you are doing AI training work on Mercor or Outlier or any of these platforms you already know that email that says the project has concluded, and the thing is it can come any day without warning, even Mercor confirmed some projects were paused this December after a security issue. So what I do is I don't depend on one project, I keep more than one platform running at the same time so when one pauses the others are still paying. Make sure your profile and CV are ready on each one before the pause comes, not after. If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+**Telegram:**
+```
+If you do AI training work, don't build your whole month on one project.
+
+Mercor confirmed this December that some customers paused projects after a security incident: https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+
+Keep more than one platform active so a pause doesn't stop your income. Get your CV ready for each one here: https://www.workproxy.fun
+```
+
+---
+
+### [1109] Assistant — 2026-12-29 08:34 WAT
+
+I added 3 new micro1 jobs to Work Proxy as worldwide roles, out of 8 new listings I found on micro1 and Mercor. Only the computational mathematician role clearly says it's open worldwide.
+
+- [Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics](https://jobs.micro1.ai/post/522b2d9c-c511-4e01-a15a-862a055620f8?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=referral&utm_medium=share&utm_campaign=job_referral), $100–$200/hr, open only to candidates outside the European Union, so it's incorrectly marked as worldwide
+- [Engineering PhD](https://jobs.micro1.ai/post/02dcb4aa-20c7-42c1-9f15-275f34d97520?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=referral&utm_medium=share&utm_campaign=job_referral), $80–$95/hr, fully remote, but the listing doesn't name eligible countries
+- [Computational Mathematician (Lean 4)](https://jobs.micro1.ai/post/d08ea0b4-d88b-4655-b041-5a41f8211a05?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=referral&utm_medium=share&utm_campaign=job_referral), $60–$120/hr equivalent, paid per accepted task, global and fully remote
+
+---
+
+### [1110] Assistant — 2026-12-29 08:34 WAT
+
+Here are three X drafts for these roles. None have been posted, and each can have a follow-up reply linking to `https://www.workproxy.fun/jobs`.
+
+1. I found a $100–$200/hr remote role on micro1 for senior mechanical design engineers working on robotics. It's open to candidates located outside the European Union.
+
+2. I found an $80–$95/hr remote engineering role on micro1. It's for PhDs and PhD candidates in electrical, mechanical, chemical, industrial, or aerospace engineering.
+
+3. I found a global remote role on micro1 paying the equivalent of $60–$120/hr for computational mathematicians who use Lean 4. Payment is per accepted task.
+
+---
+
+### [1111] Jafar — 2026-12-29 12:22 WAT
+
+Can you help me go on X Reddit, look for someone with Binance VIP 3
+
+---
+
+### [1112] Assistant — 2026-12-29 12:22 WAT
+
+Let me check whether we've talked about Binance VIP before.
+
+---
+
+### [1113] Assistant — 2026-12-29 12:22 WAT
+
+What do you need someone with Binance VIP 3 for? That'll tell me who to look for.
+
+---
+
+### [1114] Jafar — 2026-12-29 12:24 WAT
+
+i want to make them trade under me
+
+---
+
+### [1115] Assistant — 2026-12-29 12:24 WAT
+
+I'll look for public posts from Binance VIP 3 traders on X and Reddit, and check whether an existing VIP can be moved under a new referrer.
+
+---
+
+### [1116] Assistant — 2026-12-29 12:24 WAT
+
+I'm holding off on finding individual VIP 3 holders, because a Binance referral wouldn't pay you anything for one. Under [Binance's referral rules](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b), commission only covers regular, VIP 1 and VIP 2 users, and it stops once someone reaches VIP 3.
+
+Be careful if someone offered you a cut for finding a VIP 3 account. A lot of posts on X this month are urgently asking for these accounts and promising big payouts, one of them offering 10% of 10 million USDT. Offers like that can be scams or attempts to move money through someone else's account.
+
+What setup did you have in mind? If you want to refer traders to another exchange or get them into an official copy trading program, tell me which one.
+
+---
+
+### [1117] Jafar — 2026-12-29 14:02 WAT
+
+Write me an article on how to set up proxy, and what are, what's are the ways that you can set up proxy, three ways that you can use proxy, then you promote NordVPN, an X article.
+
+---
+
+### [1118] Assistant — 2026-12-29 14:02 WAT
+
+I'll check how we set up your earlier X Articles first.
+
+---
+
+### [1119] Jafar — 2026-12-29 14:04 WAT
+
+[Answering your question t328s1471 with "NodeMaven, with my referral link": "Which one should the article promote?"]
+Promote NodeMaven with my referral link and codes
+
+---
+
+### [1120] Assistant — 2026-12-29 14:04 WAT
+
+I'm writing the proxy setup article with your NodeMaven link and codes now. Once it's ready, I'll save it as a draft on your X account.
+
+---
+
+### [1121] Assistant — 2026-12-29 14:08 WAT
+
+The article text is written, and I'm working on the cover banner and images now. After that, I'll put it into an X draft.
+
+---
+
+### [1122] Assistant — 2026-12-29 14:09 WAT
+
+Your proxy setup article is saved as an unpublished draft in [X Articles](https://x.com/compose/articles). It covers setting up a proxy with a browser extension, on Windows and Mac, and on Android and iPhone. It ends with your NodeMaven referral link and the `CAPTAIN35` and `CAPTAINPLUS` codes, and it includes this cover plus three images.
+
+---
+
+### [1123] Jafar — 2026-12-29 14:20 WAT
+
+give me caption for it
+
+---
+
+### [1124] Assistant — 2026-12-29 14:20 WAT
+
+3 simple ways to set up a proxy on your browser, computer, or phone.
+
+One wrong port or setting and your internet stops working.
+
+Step-by-step guide inside, plus 35% off the proxy I use.
+
+---
+
+### [1125] Jafar — 2026-12-29 16:04 WAT
+
+Add this to your design Reference
+
+[Attached image]
+- /home/box/agent-data/agents/3ca0fcc2-992f-4e71-9a5a-662f2811e4bf/attachments/d91cb130b0780ff02ef5401d577e326ec6d8a7d504af084419a07cd1eea6da3b.jpg (55 KB): an image already shown to you inline, so use this path only when you need the file itself (crop, convert, copy, upload, or send it on)
+
+---
+
+### [1126] Assistant — 2026-12-29 16:04 WAT
+
+Saving it to my design references now.
+
+---
+
+### [1127] Assistant — 2026-12-29 16:04 WAT
+
+I added this indigo earnings-chart style to your X Article banner references and updated my note on them. When I use it, I'll borrow the look and leave out that person's name and earnings.
+
+---
+
+### [1128] Assistant — 2026-12-30 08:17 WAT
+
+Crowtado is today's biggest topic, with people sharing payouts from recording phone videos for AI training. My drafts are below, and nothing has been posted.
+
+- **Crowtado phone recordings.** [@prestonarcai's post](https://x.com/prestonarcai/status/2137559495362400347) has about 153K views and 739 bookmarks after claiming a $65 (₦95,345) payout to Opay. A good angle is that only approved recordings get paid. Similar details did well in [a specific Crowtado task post](https://x.com/DcOrezzy/status/2137988889130491941) and [this YouTube video](https://www.youtube.com/watch?v=41uwPwVfuZ8).
+- **AI interviews.** [@Big_Abdvl's post](https://x.com/Big_Abdvl/status/2137558870663004292) on Mercor, micro1 and Begun interviews has about 14.7K views. You could show yourself practicing one answer on camera.
+- **Rewriting CVs.** [Another post from @Big_Abdvl](https://x.com/Big_Abdvl/status/2137947649777299776) on turning office CVs into AI training CVs has about 18.3K views. A before-and-after of one bullet would work here.
+- **YPAI customer support role.** [@RemotejobWtessy's post](https://x.com/RemotejobWtessy/status/2137564250478399664) has about 7.4K views. The role is open to Nigerians, pays $10–$27/hr, and doesn't require a CV.
+- **Holiday freight rates.** [FreightWaves reports](https://www.freightwaves.com/news/ppi-drops-to-71) a record spot rate of $3.92 per mile even as freight volume fell. You could warn dispatchers not to use December rates as their January baseline.
+
+---
+
+### [1129] Assistant — 2026-12-30 08:17 WAT
+
+**X post** (attach a screenshot of Crowtado's task requirements):
+I've been scoring AI outputs against task rubrics since January 2025, and the same rule applies to Crowtado recordings.
+
+Crowtado only pays for approved recordings, so read each task's requirements and watch your video before uploading to avoid wasting data.
+
+**Reply under it:**
+Sign up for Crowtado here: https://www.crowtado.com/sign-up?ref=7UEEJ6PC
+
+**TikTok script:**
+If you're trying to start AI work and all you have is a phone, let me show you something. People in Nigeria have been posting payment screenshots from Crowtado this week, and one post said the person received ninety-five thousand Naira in Opay. Now, on Crowtado you record yourself doing an activity and AI companies use those recordings, and they don't charge you to sign up or to get paid, which is good. But they only pay after your recording is approved, and there's somebody saying on X that their payment has been pending for almost two weeks now.
+
+Let's say there's a task for assembling a shelf. You open it and it shows you the pay and what you need before you start, maybe your phone strapped to your head or your chest, then you record yourself doing exactly what they asked, and before you upload you watch it back, because uploading video takes data and if they reject it that data is gone. Crowtado also says they don't guarantee any fixed income, it depends on available tasks and accepted work. If you want to learn the kind of AI training work I do, where I score AI answers against a rubric, there's the AI Training Master Class on Work Proxy. If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+**Telegram:**
+```
+A lot of people are sharing Crowtado payout screenshots this week. On Crowtado, you record an activity and get paid if it's approved. Some tasks only need a phone, and Crowtado doesn't charge you to sign up or get paid.
+
+It doesn't guarantee a fixed income, and one user on X says a payment has been pending for almost two weeks. Read the task and watch your video before uploading so you don't waste data.
+
+Sign up for Crowtado: https://www.crowtado.com/sign-up?ref=7UEEJ6PC
+AI Training Master Class: https://www.workproxy.fun/academy
+```
+
+---
+
+### [1130] Assistant — 2026-12-30 08:30 WAT
+
+I added one new worldwide job to Work Proxy today, out of six new listings from micro1 and Mercor. It's the [Distinguished Researcher role on micro1](https://jobs.micro1.ai/post/e907f607-30db-415a-9d0a-7cb7eac15cdd?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=referral&utm_medium=share&utm_campaign=job_referral), paying $200–$400/hr with flexible hours.
+
+Here's an X draft for it, which I haven't posted:
+
+> I found a micro1 role paying $200–$400/hr for a Distinguished Researcher in its Research Program. The time commitment is flexible, so researchers can set a weekly schedule around their existing work.
+
+Follow-up reply: `https://www.workproxy.fun/jobs`
+
+---
+
+### [1131] Jafar — 2026-12-30 09:55 WAT
+
+https://x.com/cryptcaapo/status/2137522520064414173?Dk=qbjao-b9FfhJqtUb_2Q&s=46 GO TO THE COMMENT SECTION SELECT 10 PEOPLE GIVE THME 30 MINUTE OF INTERVIW CREDIT AND 2 CV CREATION CREDITS , THEN MAKE A TWEET ABOUT THE WINNERS TAGGING THEM , THN SEND THME ALL A PROFESSIONAL EMAIL USINF RESEND THAT THEYHAVE BEEN CREDITED MAKE SURE THE EMAIL'S STYLE MATCHES ORE BRANDING AND THEME
+
+---
+
+### [1132] Assistant — 2026-12-30 09:55 WAT
+
+On it. I'll pick 10 winners from the comments, add their credits, and get the tweet and branded email ready.
+
+---
+
+### [1133] Assistant — 2026-12-30 09:58 WAT
+
+I haven't credited anyone yet, because only 9 commenters met every rule and the site can't give out 2 CV credits as it stands.
+
+Those 9 liked, reposted, and commented an email that's registered on Work Proxy. The closest 10th is @calveenp, who registered and liked the post, but I couldn't find a repost from them. X showed me 15 of the 16 reposts, so theirs could be the missing one. In total, 12 commenters have registered accounts.
+
+CV credits only come from a paid pack of 4. Recording a fake purchase would give each winner 4 credits and count as a sale, so giving exactly 2 needs a small code change. The 30 minutes of interview time can go in right away.
+
+The email below is ready but hasn't been sent. It goes out from `Work Proxy <onboarding@workproxy.fun>` with the subject "You won the Work Proxy giveaway."
+
+---
+
+### [1134] Jafar — 2026-12-30 11:05 WAT
+
+[Answering your question t331s1489 with "10 at random from all 12 registered\n\nGive interview time now, CV credits later": "Giveaway winners"]
+Who should win?
+Pick 10 at random from all 12 registered commenters
+
+How should I handle the CV credits?
+Give the interview time now and add the CV credits later after a code change
+
+---
+
+### [1135] Assistant — 2026-12-30 11:05 WAT
+
+Got it. I'll draw 10 winners and add their interview time, then start on the code change for CV credits.
+
+---
+
+### [1136] Assistant — 2026-12-30 11:05 WAT
+
+The [code change for free CV credits](https://cursor.com/agents/bc-d215ec6a-7e7a-58e6-9033-748223c5c52a) is underway, and I'm drawing the winners now. I'll also update the email to say the CV credits are coming soon.
+
+---
+
+### [1137] Assistant — 2026-12-30 11:07 WAT
+
+All 10 winners now have 30 minutes of Interview Copilot time, and I checked each balance. Here's the tweet:
+
+```
+Congrats to our 10 giveaway winners: @useey3332 @0xsuso1 @calveenp @AhmadTashas @NASIRISIAKh @maadu_sm @force_5x @k4y_633 @MrNep_USO @VictorNkrumah11
+
+I've added 30 minutes of Interview Copilot time to each of your Work Proxy accounts. Your 2 CV credits will follow soon.
+```
+
+---
+
+### [1138] Assistant — 2026-12-30 11:07 WAT
+
+Each winner would get their own copy of this email, with their first name, from `Work Proxy <onboarding@workproxy.fun>` under the subject "You won the Work Proxy giveaway."
+
+It goes to `musmanyarima3602@gmail.com`, `manugrey552@gmail.com`, `aliyuridwan8@gmail.com`, `ahmadtashas04@gmail.com`, `nasirisiakh629@gmail.com`, `dka262cf@outlook.com`, `ahshaffa1@gmail.com`, `kabirou2468@gmail.com`, `usamuel05@gmail.com` and `gracenkrumahprempeh@gmail.com`.
+
+---
+
+### [1139] Jafar — 2026-12-30 11:08 WAT
+
+[Answering your question t331s1498 with "Send to all 10": "Should I send this email to all 10 winners?"]
+Yes, send the email to all 10 winners
+
+---
+
+### [1140] Assistant — 2026-12-30 11:08 WAT
+
+Sending the email to all 10 winners now.
+
+---
+
+### [1141] Assistant — 2026-12-30 11:09 WAT
+
+All 10 winner emails were delivered, with no bounces. The code change for CV credits is still in progress, and I'll let you know when it's ready.
+
+---
+
+### [1142] Assistant — 2026-12-30 11:31 WAT
+
+The [free CV credits update](https://github.com/capteeen/workproxy/pull/52) is ready and its checks passed. Free credits work like paid ones but don't count as sales or earn referral commission, and you can hand out more later from `/admin/cv-credits`.
+
+If you approve, I'll apply the database update, publish the change, and then give each of the 10 winners 2 CV credits.
+
+---
+
+### [1143] Jafar — 2026-12-30 11:35 WAT
+
+[Answering your question t331s1505 with "Publish and give the credits": "Should I publish this and give the winners their CV credits?"]
+Push PR #52 and give the 10 winners 2 CV credits each
+
+---
+
+### [1144] Assistant — 2026-12-30 11:35 WAT
+
+Publishing the update now. Once it's live, I'll give each winner their 2 CV credits.
+
+---
+
+### [1145] Assistant — 2026-12-30 11:38 WAT
+
+All 10 winners now have their 2 CV credits, and the update is live on Work Proxy. You can give out free CV credits yourself anytime from the [CV credits admin page](https://www.workproxy.fun/admin/cv-credits).
+
+Here's the tweet updated to match:
+
+```
+Congrats to our 10 giveaway winners: @useey3332 @0xsuso1 @calveenp @AhmadTashas @NASIRISIAKh @maadu_sm @force_5x @k4y_633 @MrNep_USO @VictorNkrumah11
+
+I've added 30 minutes of Interview Copilot time and 2 CV credits to each of your Work Proxy accounts.
+```
+
+The earlier email told them the CV credits were coming soon. I can draft a short follow-up letting them know the credits are ready.
+
+---
+
+### [1146] Jafar — 2026-12-30 13:30 WAT
+
+Can you make me an x article on how to use our interview co pilot test and take screenshots of the process also highlight it works on chrome browser
+
+---
+
+### [1147] Assistant — 2026-12-30 13:30 WAT
+
+I can't write a guide that shows people how to use the Interview Copilot to get answers during live hiring interviews. That's helping them cheat on assessments that are meant to measure their own skills.
+
+I can make an X Article on how to prepare for AI interviews on Mercor, micro1 and Begun instead, covering common question types, how to structure answers, and how to practice. If the Copilot has a practice or mock interview mode, I can walk through that with screenshots and mention that it runs on Chrome.
+
+---
+
+### [1148] Assistant — 2026-12-31 04:41 WAT
+
+Sorry, Jafar. Begun rejected your identity verification and says the decision is final. Their support team emailed you at 3:56 AM WAT today with the subject "Your identity verification result." They said they can't share further details and will offboard your account. The email had no reason, no appeal option and no way to retry, so I've stopped watching for a reply.
+
+Your Begun referral links are in your Begun article, your posts and the Work Proxy jobs page. They may stop working once your account is closed, so I can check them and swap them out if they break.
+
+---
+
+### [1149] Assistant — 2026-12-31 08:23 WAT
+
+It's been a quieter holiday period, with less engagement than yesterday, but two posts disagree about when Begun applicants will hear back. My drafts below explain the difference, and nothing has been posted.
+
+- **Begun language jobs.** [@hannytalker's post](https://x.com/hannytalker/status/2137846591683793010) has about 10.5K views, and [@kane_120's post](https://x.com/kane_120/status/2137816648639779193) has about 10K. [Begun's Igbo listing](https://app.begun.com/opportunities/expert-opportunity-native-igbo-speaker-20-hr) says applicants will hear back by 31 January 2027 and get a separate email when tasks open.
+- **Freight dispatcher scams.** [FMCSA warned](https://www.ccjdigital.com/technology/cybersecurity/article/16614430/fmcsa-fraud-alert-fake-motus-portals-phishing-scams) about fake Motus portals and MCS-150 phishing emails. This could lead into The Dispatch Bible.
+- **Old job listing reshared.** [@OlatunjiAyokan2 reposted](https://x.com/OlatunjiAyokan2/status/2137954899790794944) a $6/hr Meridial fact-checking job that he'd already posted in October. It's at about 6.9K views.
+- **AI roles for creatives.** [Another post](https://x.com/OlatunjiAyokan2/status/2138298041828274613) lists roles for photographers, musicians and designers, but it's unclear whether Nigerians can apply.
+- **Year-end recaps.** [@thedocsgirl advised](https://x.com/thedocsgirl/status/2138305992576106690) AI training workers to keep records, which you could turn into a simple tracker for 2027.
+
+---
+
+### [1150] Assistant — 2026-12-31 08:23 WAT
+
+**X post** (attach a screenshot of the Begun Igbo listing showing the dates):
+I've been fact-checking AI answers since January 2025, and today I checked two posts about Begun's $20/hour language jobs against Begun's listing.
+
+One says onboarding emails start on 31 January 2027, but Begun says applicants will hear back by that date and will get a separate email when tasks open, so weeks of silence don't necessarily mean you were rejected.
+
+**Reply under it:**
+Begun's Igbo listing: https://app.begun.com/opportunities/expert-opportunity-native-igbo-speaker-20-hr
+AI Training Master Class: https://www.workproxy.fun/academy
+
+**TikTok script:**
+I've been working as an AI evaluator since January 2025, checking claims against the original source, and today I did the same thing with these Begun posts that people are sharing, because two of them are saying different things about when you'll hear back. Now Begun has these language jobs for Igbo, Yoruba and Nigerian Pidgin, and I looked at the Igbo one on Begun's own site, which pays $20 per hour. One post on X says you'll hear back by 31st January 2027, and another post says they'll start sending onboarding emails from 31st January, so if you've been checking your email every day you can get confused about which one to believe.
+
+On Begun's page, it says applicants will hear back by 31st January 2027, and then separately it says they'll email you as soon as tasks open, so getting selected and actually starting paid work can happen at different times. Let's say you speak Igbo and they select you. When the task email comes, you might read a short passage aloud, or talk with a family member, or check a recording, and each task takes 5 to 30 minutes on your phone or laptop. A 15-minute task would be $5, but there's no minimum hours, so I can't tell you how many tasks anybody will get. You should also check the listing for your own language before you spend data applying, because each one has its own requirements, and before your first payout Begun will ask you to verify your identity. Meanwhile, you can keep applying elsewhere if you want. So yeah, check the original listing before you forward these posts to anybody. If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+**Telegram:**
+```
+Two posts going around on X give different dates for Begun's African language jobs, so I checked Begun's listing for native Igbo speakers.
+
+Begun says applicants will hear back by 31 January 2027. It will send another email when tasks open. One of the X posts says onboarding emails will only start on 31 January, but that's not what the listing says.
+
+The Igbo tasks pay $20 per hour for the time each task takes. Each one is 5 to 30 minutes, on a phone or laptop, and there are no minimum hours. The work includes reading passages aloud, having short conversations, and writing down or checking recordings. You need to verify your identity before your first payout.
+
+Check the listing for your own language and country before applying. Applying doesn't guarantee that you'll get paid tasks.
+
+Begun Igbo listing: https://app.begun.com/opportunities/expert-opportunity-native-igbo-speaker-20-hr
+If you want to learn how I check and score AI answers, the AI Training Master Class is here: https://www.workproxy.fun/academy
+```
+
+---
+
+### [1151] Notification — 2026-12-31 08:23 WAT
+
+Automation 'Daily AI Training Jobs Scraper & Tweet Drafts' completed:
+No user message sent because no genuinely new worldwide listing was found. The script reported 3 new listings inserted and flagged 1 as worldwide, but that listing, micro1's U.S. Lawyer role ($50–$100/hr), is restricted to U.S.-qualified lawyers only. It may need to be corrected on Work Proxy if it was saved as worldwide.
+
+---
+
+### [1152] Jafar — 2026-12-31 12:32 WAT
+
+Now focus on looking for Ai training roles for Nigerians , generalist get me 3 role and tweet to post
+
+---
+
+### [1153] Assistant — 2026-12-31 12:32 WAT
+
+On it. I'll find 3 generalist AI training roles that Nigerians can apply for right now and write you a tweet to post.
+
+---
+
+### [1154] Assistant — 2026-12-31 12:36 WAT
+
+I'm still going through the job boards and checking which generalist roles actually say Nigerians can apply. Once I have 3 confirmed ones, I'll write the tweet.
+
+---
+
+### [1155] Assistant — 2026-12-31 12:38 WAT
+
+Here are 3 generalist AI training roles that Nigerians can apply for. Each listing page confirms Nigeria is eligible, and none asks for a degree.
+
+- [AI Trainer, Generalist Contributor on OpenTrain AI](https://www.opentrain.ai/jobs/generalist-ai-training-contributor--cmx5x09do000407kza2vruf44/), about $20–$35/hr per task, part-time. It needs fluent English and broad general knowledge, includes a short AI interview, and lists Nigeria by name. Open until 30 Jan 2027.
+- [Generative AI Content Reviewer on Rise Data Labs](https://experts.risedatalabs.com/jobs/entry-level-remote-job-generative-ai-content-reviewer-2glts), $15–$30/hr. You review AI images against prompts, no experience needed, and all countries are welcome.
+- [AI Response Evaluator (Cricket Updates) on OpenTrain AI](https://www.opentrain.ai/jobs/manger--cmy7cji1h000208jkgl49c9hc/), $9/hr, part-time. It needs fluent English and is open worldwide.
+
+micro1 also has a [Data Annotator role](https://jobs.micro1.ai/post/ed7e3327-b2bb-4cc5-8cd1-150b1399bd29?referralCode=8c8c8a76-a6e3-4378-9f73-37207f734117&utm_source=referral&utm_medium=share&utm_campaign=job_referral) paying $6–$10/hr through your referral link. I left it out because the page only says "Remote" and doesn't confirm Nigeria.
+
+---
+
+### [1156] Assistant — 2026-12-31 12:38 WAT
+
+**Tweet:**
+```
+I found 3 remote AI training roles Nigerians can apply for right now, paying up to $35/hr.
+
+Most AI training listings I check are US-only or need a specialist degree. These three are generalist roles with no degree listed.
+```
+
+**Reply under it:**
+```
+OpenTrain AI Trainer: https://www.opentrain.ai/jobs/generalist-ai-training-contributor--cmx5x09do000407kza2vruf44/
+Rise Data Labs Reviewer: https://experts.risedatalabs.com/jobs/entry-level-remote-job-generative-ai-content-reviewer-2glts
+OpenTrain Evaluator: https://www.opentrain.ai/jobs/manger--cmy7cji1h000208jkgl49c9hc/
+More jobs: https://www.workproxy.fun/jobs
+```
+
+I also corrected micro1's U.S. Lawyer role on your jobs page, which had been marked as worldwide. It now says it's only for U.S.-qualified lawyers.
+
+---
+
+### [1157] Jafar — 2026-12-31 12:39 WAT
+
+List them one work proxy the. Se list the links on work proxy instead of
+
+---
+
+### [1158] Assistant — 2026-12-31 12:39 WAT
+
+Got it. I'll add the 3 roles to the Work Proxy jobs page and update the reply so it links to them there.
+
+---
+
+### [1159] Assistant — 2026-12-31 12:41 WAT
+
+All 3 roles are now live on Work Proxy. Here's the updated reply with your links:
+
+```
+OpenTrain AI Trainer: https://www.workproxy.fun/jobs/opentrain-ai-trainer-generalist
+Rise Data Labs Reviewer: https://www.workproxy.fun/jobs/rise-data-labs-ai-content-reviewer
+OpenTrain Evaluator: https://www.workproxy.fun/jobs/opentrain-ai-response-evaluator-cricket
+```
+
+All three are tagged as worldwide. The OpenTrain AI Trainer role is actually open to a list of countries that includes Nigeria, and its Work Proxy page says that.
+
+---
+
+### [1160] Jafar (voice) — 2027-01-01 01:50 WAT
+
+Voice call notes: Content creation.
+What Jafar said on the call: "Hey, I want you to help me act as an interviewer."
+
+---
+
+### [1161] Assistant — 2027-01-01 01:50 WAT
+
+Our call cut off just as we were starting your content creation mock interview. Call me back whenever you're ready, or I can send the interview questions here one at a time.
+
+---
+
+### [1162] Jafar (voice) — 2027-01-01 02:14 WAT
+
+Voice call notes: The article.
+What Jafar said on the call: "Yes, let's continue.", "Really, after realizing the headline, I", "Didn't match the content. I made some key changes.", "First, I wrote the headline to be better reflect the main points of"
+
+---
+
+### [1163] Assistant — 2027-01-01 02:14 WAT
+
+The call dropped while you were explaining how you rewrote the headline to match the article. You started that answer well. To finish it strong, add the result of the change, like more clicks, longer reading time, or fewer bounces, using your real numbers. Call back anytime and we'll pick up from there.
+
+---
+
+### [1164] Jafar (voice) — 2027-01-01 02:23 WAT
+
+A voice call ended.
+
+---
+
+### [1165] Jafar (voice) — 2027-01-01 02:33 WAT
+
+A voice call ended.
+
+---
+
+### [1166] Jafar — 2027-01-01 03:09 WAT
+
+I want you to start applying for a rule zone after query. Start applying for a rule zone after query for me.
+
+---
+
+### [1167] Assistant — 2027-01-01 03:09 WAT
+
+Happy to help with AfterQuery roles. I'll check what's open first, so you can pick which ones to apply for.
+
+---
+
+### [1168] Assistant — 2027-01-01 03:09 WAT
+
+I'd hold off on AfterQuery. It can't pay bank accounts in Nigeria, and it asks people in unsupported countries not to start onboarding at all. Several trackers quote this from AfterQuery's own payment countries page, including [AITraining.jobs](https://aitraining.jobs/platforms/afterquery/how-to-apply). It goes by where your bank is and the location on your profile, so you'd put hours into unpaid assessments with no way to get paid.
+
+Mercor and micro1 both pay Nigerian accounts. I can pull the open roles there that fit your Web3, marketing and AI evaluator background and apply to the ones you pick, or go with the OpenTrain and Rise Data Labs roles from earlier today.
+
+---
+
+### [1169] Jafar (voice) — 2027-01-01 03:14 WAT
+
+Voice call notes: I believe between 25 and 30, actually.
+What Jafar said on the call: "I would love to start by discussing my experience and sales, uh, enablements. I've managed various marketing initiatives focused on user acquisition and community engagement across centralized exchanges. Developing effective sales materials has always been a key part of my role, ensuring clarity and relevance for my audience. What specific aspect would you like me to delve into?", "One specific asset I've built was a sales presentation for", "Uh, sex campaign aimed at increasing user acquisition by 30%. I focused on slightly outlining the platform's unique feature and benefits. So, to measure its effectiveness, I tracked user registrations and engagement rates following the campaign. That data showed a 25% increase in signups, indicating we were on the right track. Would you like to hear more about how I created the presentation?", "Hm."
+
+---
+
+### [1170] Assistant — 2027-01-01 03:14 WAT
+
+Good sales enablement practice. The CEX campaign example, with a 30% target and a 25% rise in signups, is the right kind of answer. Three fixes would make it stronger:
+
+- **Name the company and say "CEX" clearly.** It came through sounding like "sex campaign." Say something like "a user acquisition deck for AscendEX," and only name the company if that's where you actually did it.
+- **Give one exact number.** "Between 25 and 30" sounds unsure, so use the real figure and add the time period, like "in six weeks."
+- **Finish answers with the result.** You ended twice with "Would you like to hear more?" Close on the outcome or what you learned, and let the interviewer ask for more.
+
+Call back anytime to keep going.
+
+---
+
+### [1171] Assistant — 2027-01-01 08:16 WAT
+
+Happy New Year, Jafar! It was a quiet holiday, but a post about landing a remote job paid in dollars is getting far more bookmarks than anything else in your niche. Today's drafts below are built around it, and nothing has been posted.
+
+- **Landing a remote job through one cold email.** [@treyvijay's post](https://x.com/treyvijay/status/2138267458964451503) has about 24.1K views and 541 bookmarks. After repeated final-round rejections from bigger companies, he emailed founders of new startups on Product Hunt and got hired at ChainGPT. You can connect this to your own remote Web3 work from Zaria.
+- **Handshake AI projects are back.** [@Remotely_Ai](https://x.com/Remotely_Ai/status/2138509551523471441), [@DaveJackWeb3](https://x.com/DaveJackWeb3/status/2138559130923074036) and [@hezycrypto](https://x.com/hezycrypto/status/2138376060710371835) are posting about Lumière, Hedgehog and Bibliotheca. Many posts offer to manage or create accounts for other people, but you could explain what the projects are using [this breakdown](https://aitrainer.work/platforms/handshake/projects).
+- **Running many AI training accounts.** [@yinkathenoob says](https://x.com/yinkathenoob/status/2138675663229845939) airdrop farming prepared him to manage many Outlier and Handshake accounts. You could suggest using one verified account with a CV tailored to your field instead.
+- **Broker transparency for dispatchers.** FMCSA is taking comments until 8 February on a rule about whether brokers can hide rates, according to [FreightWaves](https://www.freightwaves.com/news/carriers-brokers-and-load-boards-are-already-fighting-over-the-new-broker-transparency-rule-and-the-battle-line-is-waivers). [Another FreightWaves report](https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud) says FMCSA's registration chief is retiring during the switch to Motus.
+- **Domain knowledge in AI training.** [@KuritoL](https://x.com/KuritoL/status/2138849290227487130) and [@strubulus](https://x.com/strubulus/status/2138307540416868739) argue that AI labs need people who know their field well. You can add your own experience as an evaluator since January 2025.
+
+---
+
+### [1172] Assistant — 2027-01-01 08:16 WAT
+
+**X post** (attach a screenshot of the "Plan B" section of his post):
+I've worked remote Web3 marketing roles from Zaria, including Marketing Specialist at AscendEX, and @treyvijay's breakdown of landing a USD remote job is worth bookmarking.
+
+His first 100–200 cold emails to big remote companies got interviews, but senior candidates kept beating him. What worked was emailing founders of startups that had just launched or raised money on Product Hunt.
+
+**Reply under it:**
+Full post: https://x.com/treyvijay/status/2138267458964451503
+Tailor your CV to each company before you send it: https://www.workproxy.fun/cv
+
+**TikTok script:**
+So I saw this post on X from a developer in India who got a remote job paying in dollars just by sending one email to a founder, no referral, no recruiter, nothing like that, and I've worked remote Web3 roles from here in Zaria, so I went through everything he did. First thing he did was make a list of 100 to 200 remote companies and email the CEO or the HR of each one with his CV, and he got plenty interviews, but the big companies kept rejecting him in the last round because they wanted more experience. So he changed who he was emailing. He went to Product Hunt, looked for small startups that just launched or just raised money, checked their product and their careers page, then found the founder's email and sent a short email straight to the founder, and that's how he got the job at ChainGPT. Also, if you can't find the founder's email, just email anybody in that company and politely ask for the right contact, because most times they will reply you. Now the part most people miss is that your CV has to match what that startup is building, so don't send one CV to everybody, tailor it for each company before you send the email. If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+**Telegram:**
+```
+A developer on X shared how he got a remote job paying in dollars with one email to a founder.
+
+First he emailed 100 to 200 big remote companies. He got interviews, but they kept choosing people with more experience.
+
+Then he switched to small startups that just launched or raised money on Product Hunt, emailed the founder directly, and got hired at ChainGPT.
+
+If you can't find the founder's email, email anyone at the company and ask for the right contact.
+
+Full post: https://x.com/treyvijay/status/2138267458964451503
+
+Before you send any cold email, tailor your CV to that company here: https://www.workproxy.fun/cv
+```
+
+---
+
+### [1173] Assistant — 2027-01-01 08:37 WAT
+
+I added a new worldwide job to Work Proxy: [Visual Content Evaluator on micro1](https://www.workproxy.fun/jobs/micro1-visual-content-evaluator-8f13d6), paying $25–$45/hr. The role involves training AI systems to improve AI-generated images.
+
+Here's an X draft, which I haven't posted:
+
+```
+I found a remote role on micro1 paying $25–$45/hr, and it's open worldwide. Visual Content Evaluators will help train AI systems to improve the quality of AI-generated images.
+```
+
+**Reply under it:**
+```
+Apply here: https://www.workproxy.fun/jobs/micro1-visual-content-evaluator-8f13d6
+```
+
+---
+
+### [1174] Jafar — 2027-01-01 10:45 WAT
+
+Now make me TikTok script for this : https://x.com/treyvijay/status/2138267458964451503?AN=5wKjUWP7NEzSzrVTkKs&s=46
+
+---
+
+### [1175] Assistant — 2027-01-01 10:45 WAT
+
+Sure, I'll write it in your usual TikTok voice. Reading the full post first.
+
+---
+
+### [1176] Assistant — 2027-01-01 10:45 WAT
+
+I saw how a developer in India got a remote job paying in dollars, and it wasn't through LinkedIn Easy Apply or a referral. It was one email to a founder.
+
+Now, this guy spent four years stacking skills, frontend, mobile, backend, then Web3, so a small team could hand him a whole feature. Then he made a spreadsheet, and every single day he collected fifteen to twenty companies hiring remotely, found the email of the CEO or CTO or somebody in HR, and he did that for fifteen days until he had between 100 and 200 companies. He emailed all of them with his CV, and he got interviews, plenty of interviews, but they kept rejecting him in the last round because they wanted more experience.
+
+So he changed who he was emailing. He went to Product Hunt, looked at startups that just launched, checked if the product was real, checked if they just raised money, checked their careers page, and then he sent a short email straight to the founder. That's how he got the job at ChainGPT.
+
+And if he couldn't find the founder's email, he'd just email anybody in that company and politely ask for the right contact, and most times they replied.
+
+Now I'm not saying it's fast. Finding emails takes time and plenty of people won't reply you. But I've worked remote Web3 roles from here in Zaria and I know how it feels to send a hundred applications into nothing. One email to the right person, with a CV that matches what that startup is building, is worth more than that, you know.
+
+So yeah, try it this week and let me know in the comment section.
+
+If you found this helpful, don't forget to follow for more updates like this. I will see you on the next one as always. Bye for now.
+
+---
+
+### [1177] Jafar — 2027-01-01 10:47 WAT
+
+The hook work on the hook
+
+---
+
+### [1178] Assistant — 2027-01-01 10:47 WAT
+
+Here are a few stronger hooks. Each one goes at the start and leads straight into "Now, this guy spent four years stacking skills...":
+
+1. One email. That's all it took this guy in India to get a remote job paying in dollars, after 200 applications didn't work.
+2. He emailed 200 companies, got plenty interviews, and got rejected almost every time in the last round, until he changed who he was emailing.
+3. If you've been applying for remote jobs and nobody is replying you, let me show you what one developer in India did to get paid in dollars.
+4. No referral, no recruiter, no Easy Apply, just one email to a founder, and this guy got a remote job paying in US dollars.
+
+I'd go with number 2. It starts with the struggle your viewers already know, and the twist makes them stay to hear what he changed.

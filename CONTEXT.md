@@ -62,3 +62,16 @@ Work Proxy started (MVP April 2026) as a marketplace matching UK/US account owne
 - Always use Jafar's own referral links (never ExpertWoka's).
 - Course images only from openly licensed sources (CC BY / CC0, or Apache 2.0 / public domain) with credits shown under each image. No diagrams when Jafar asks for real images.
 - Never publish, post, send or schedule anything without Jafar's approval.
+
+## Updates since 28 December 2026
+
+- Initial WORKPROXY-BRAIN PR #1 was merged into `main` on 28 Dec 2026 after Jafar said "merge". He asked for the repo to be updated every week. The **Weekly WORKPROXY-BRAIN Backup Sync** runs Fridays around 6:00 PM WAT and opens a pull request; it does not merge without Jafar's confirmation.
+- GitHub still reported `capteeen/WORKPROXY-BRAIN` as **public** on 1 Jan 2027.
+- Free CV Maker credits were added in **PR #52** (merged 30 Dec 2026). They work like paid credits but do not count as sales or earn referral commission. Jafar can grant them from `/admin/cv-credits`.
+- **PR #51** added Work Proxy AI Deals, a page of verified free plans and credits, live at https://www.workproxy.fun/ai-deals (merged 30 Dec 2026).
+- Interview Copilot updates merged 28–30 Dec 2026: phone microphone practice diagnostic (PR #48), separated audio sources (PR #49), redesigned dropdowns (PR #50), and rehearsal coaching (PR #53). PRs #46 and #47 were still open on 1 Jan 2027.
+- **PR #54** expanded professional domain preparation to 127 role profiles (merged 31 Dec 2026).
+- The `/jobs` worldwide-first upgrade is **PR #45**, still open on 1 Jan 2027 and waiting for Jafar to say "push".
+- On 31 Dec 2026 Begun Support emailed that Jafar's identity verification was rejected and the decision is final, with offboarding. The one-shot Begun reply watch was stopped.
+- The Live Interview Copilot does not save conversation transcripts. It stores interview setup and remaining time only.
+- AfterQuery cannot pay bank accounts in Nigeria and asks people in unsupported countries not to start onboarding. On 1 Jan 2027 the assistant advised Jafar not to apply there.
